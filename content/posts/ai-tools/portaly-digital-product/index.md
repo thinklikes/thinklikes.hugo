@@ -75,7 +75,6 @@ Portaly 是台灣團隊做的多連結工具。註冊後會拿到一個 `portaly
 提示詞裡要寫「請用繁體中文」，沒寫的話，故事預設會用英文產生。
 
 ![gemini-storybook-result.png](gemini-storybook-result.png "Gemini Storybook 產生的繪本")
-<!-- 截圖：Gemini Storybook 產生完成的繪本畫面，挑一頁有插圖與文字的頁面 -->
 
 ### 2. 修改不滿意的地方
 
@@ -99,7 +98,6 @@ Portaly 是台灣團隊做的多連結工具。註冊後會拿到一個 `portaly
 2. 打開 PDF 從頭到尾看一次，確認每一頁的圖和文字都完整
 
 ![gemini-storybook-download.png](gemini-storybook-download.png "繪本右上角的下載圖示")
-<!-- 截圖：Storybook 繪本閱讀畫面右上角，標出下載圖示 -->
 
 ### 4. 放到雲端
 
@@ -109,7 +107,6 @@ Portaly 是台灣團隊做的多連結工具。註冊後會拿到一個 `portaly
 Portaly 的商品內容是用連結交付，買家付款後會拿到這個連結，所以檔案要先放在雲端。
 
 ![portaly-google-drive-share.png](portaly-google-drive-share.png "Google 雲端硬碟的共用設定")
-<!-- 截圖：Google 雲端硬碟共用視窗，標出「知道連結的任何人」與「複製連結」（Email、其他人的頭像請打馬賽克） -->
 
 {{< alert icon="triangle-exclamation" >}}
 拿到連結的人都能開啟檔案，買家也可能把連結轉給別人。不要把不想公開的個資放進要賣的檔案裡。
