@@ -1,6 +1,6 @@
 +++
 date = '2026-11-28'
-draft = true
+draft = false
 title = 'AI 省時小工具（4） - 用 Portaly 免費做個人頁，賣出你的第一個數位商品'
 description = '用 Gemini Storybook 做一本動物繪本電子書，再用 AI 寫好介紹文案，放上 Portaly 的免費個人頁販售，讀者付款後自動拿到檔案，不用自己架站或處理金流。'
 tags = ['Portaly', 'Gemini', '數位商品', '個人頁', '繪本']
