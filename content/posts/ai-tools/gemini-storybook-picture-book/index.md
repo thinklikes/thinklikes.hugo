@@ -7,8 +7,7 @@ tags = ['Gemini', 'Storybook', '繪本', '電子書']
 topics = ['AI 省時小工具']
 +++
 
-![gemini-storybook-demo.gif](gemini-storybook-demo.gif "Gemini Storybook 做好的繪本")
-<!-- GIF：在 Gemini Storybook 翻閱做好的繪本（5–10 秒） -->
+![gemini-storybook-cover.jpg](gemini-storybook-cover.jpg "用 Gemini Storybook 做好的繪本封面")
 
 ## 前言
 
