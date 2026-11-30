@@ -212,9 +212,16 @@ Portaly 的商品內容是用連結交付，買家付款後會拿到這個連結
 
 ![portaly-product-edit.png](portaly-product-edit.png "編輯區塊的分頁與儲存按鈕")
 
-4. **區塊編輯**：點 **更換圖片** 上傳商品封面（建議尺寸 1280 × 640），確認商品標題、價格和購買按鈕文字
+4. **區塊編輯**：
+   - 點 **更換圖片** 上傳商品封面（建議尺寸 1280 × 640），下方確認商品標題
 
-![portaly-cover-upload.png](portaly-cover-upload.png "在商品封面設定上傳封面圖片")
+![portaly-cover-upload.png](portaly-cover-upload.png "在區塊編輯上傳商品封面")
+
+   - 選 **一般商品**，填入價格，最低是 NT$60
+   - **商品簡介** 是顯示在個人頁商品卡片上的短介紹，可以填 Gemini 寫的「一句話說明」
+   - 往下確認購買按鈕文字，按 **下一頁**
+
+![portaly-block-price.png](portaly-block-price.png "填寫價格與商品簡介")
 
 5. **商品介紹**：貼上剛剛 Gemini 寫好的商品介紹
 6. **商品設定**：在 **商品內容** 貼上步驟一複製的 Google 雲端硬碟連結；**感謝內容** 可以寫一句謝謝買家的話
