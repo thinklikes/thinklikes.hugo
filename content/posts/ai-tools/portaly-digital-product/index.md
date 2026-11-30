@@ -117,13 +117,12 @@ Portaly 的商品內容是用連結交付，買家付款後會拿到這個連結
 ## 步驟二：註冊 Portaly，建立個人頁
 
 1. 打開 [Portaly](https://portaly.cc/)，點 **免費註冊**
-2. 依畫面指示完成註冊
+2. 點 **使用 Google 帳戶註冊**，選擇前面做繪本用的 Google 帳號。也可以在下方填 **信箱** 和 **密碼**，勾選 **驗證您是人類** 後按 **開始使用**
 3. 設定個人頁的網址，網址會是 `portaly.cc/你取的名字`
 
-【作者補：註冊方式（Email／Google 等）與設定網址的實際畫面，請依實測調整步驟】
+![portaly-signup.png](portaly-signup.png "用 Google 帳戶註冊 Portaly")
 
-![portaly-signup.png](portaly-signup.png "註冊 Portaly")
-<!-- 截圖：Portaly 註冊頁或設定個人頁網址的畫面（Email 請打馬賽克） -->
+【作者補：設定個人頁網址的實際畫面，請依實測調整步驟三】
 
 網址之後會放在社群簡介、名片上，建議取一個好記、和自己的名字或品牌一致的英文名稱。
 
