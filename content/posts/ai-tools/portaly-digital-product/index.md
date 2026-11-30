@@ -213,8 +213,7 @@ Portaly 的商品內容是用連結交付，買家付款後會拿到這個連結
 
 ![portaly-cover-upload.png](portaly-cover-upload.png "在商品封面設定上傳封面圖片")
 
-![portaly-new-product.png](portaly-new-product.png "新增專案並選擇數位商品")
-<!-- 截圖：變現工具 > 商品管理 > 專案列表，標出「新增專案」與「數位商品」 -->
+![portaly-new-product.png](portaly-new-product.png "在專案列表編輯商品或新增專案")
 
 ![portaly-product-content.png](portaly-product-content.png "在商品內容貼上檔案連結")
 <!-- 截圖：商品設定頁的「商品內容」欄位，標出貼連結的地方（雲端連結請打馬賽克） -->
