@@ -69,7 +69,17 @@ def icon_shop(d, cx, cy, c):
     d.arc([cx - 50, cy - 10, cx + 50, cy + 70], 20, 160, fill="white", width=14)
 
 
-ICONS = {"lock": icon_lock, "sticker": icon_sticker, "web": icon_web, "shop": icon_shop}
+def icon_book(d, cx, cy, c):
+    """打開的書，代表繪本、電子書。"""
+    d.polygon([(cx - 115, cy - 80), (cx - 8, cy - 55), (cx - 8, cy + 105), (cx - 115, cy + 80)], fill=c)
+    d.polygon([(cx + 115, cy - 80), (cx + 8, cy - 55), (cx + 8, cy + 105), (cx + 115, cy + 80)], fill=c)
+    for i in range(3):
+        y = cy - 30 + i * 32
+        d.line([(cx - 92, y), (cx - 32, y + 12)], fill="white", width=10)
+        d.line([(cx + 92, y), (cx + 32, y + 12)], fill="white", width=10)
+
+
+ICONS = {"lock": icon_lock, "sticker": icon_sticker, "web": icon_web, "shop": icon_shop, "book": icon_book}
 
 
 def main():

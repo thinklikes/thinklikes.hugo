@@ -58,7 +58,7 @@
 ```bash
 python3 scripts/make_cover.py --num <系列編號> \
   --title "<標題第一行>" --title "<標題第二行>" \
-  --color 57606a --icon-color <工具品牌色> --icon <lock|sticker> \
+  --color 57606a --icon-color <工具品牌色> --icon <lock|sticker|web|shop|book> \
   --out content/posts/<系列資料夾>/<slug>/feature.png
 ```
 
