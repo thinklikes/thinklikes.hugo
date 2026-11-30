@@ -223,7 +223,10 @@ Portaly 的商品內容是用連結交付，買家付款後會拿到這個連結
 
 ![portaly-block-price.png](portaly-block-price.png "填寫價格與商品簡介")
 
-5. **商品介紹**：貼上剛剛 Gemini 寫好的商品介紹
+5. **商品介紹**：在文字框貼上剛剛 Gemini 寫好的商品介紹，這段會顯示在商品頁上
+
+![portaly-product-intro.png](portaly-product-intro.png "在商品介紹分頁貼上介紹文字")
+
 6. **商品設定**：在 **商品內容** 貼上步驟一複製的 Google 雲端硬碟連結；**感謝內容** 可以寫一句謝謝買家的話
 7. 按右上角的 **儲存**
 
