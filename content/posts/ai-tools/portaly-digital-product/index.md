@@ -61,10 +61,8 @@ Portaly 是台灣團隊做的多連結工具。註冊後會拿到一個 `portaly
 
 ### 1. 用一段話產生繪本
 
-1. 用電腦打開 [Gemini Storybook](https://gemini.google.com/gem/storybook)，登入 Google 帳號
+1. 用電腦打開 [Gemini Storybook](https://gemini.google.com/gem/storybook)，登入 Google 帳號。免費帳號就能使用
 2. 在輸入框貼上下面這段提示詞，把【】的地方換成自己的內容
-
-【作者補：免費帳號能否使用 Storybook、入口的實際畫面與按鈕名稱】
 
 ```text
 請用繁體中文做一本給【3 到 6 歲小朋友】的繪本。
@@ -97,10 +95,8 @@ Portaly 是台灣團隊做的多連結工具。註冊後會拿到一個 `portaly
 
 ### 3. 下載成 PDF
 
-1. 在繪本右上角點 **下載** 圖示，把繪本下載到電腦
-2. 打開下載的檔案從頭到尾看一次，確認每一頁的圖和文字都完整
-
-【作者補：下載的檔案格式（PDF 或其他）與下載選項的實際畫面】
+1. 在繪本右上角點 **下載** 圖示，繪本會下載成 PDF 檔
+2. 打開 PDF 從頭到尾看一次，確認每一頁的圖和文字都完整
 
 ![gemini-storybook-download.png](gemini-storybook-download.png "繪本右上角的下載圖示")
 <!-- 截圖：Storybook 繪本閱讀畫面右上角，標出下載圖示 -->
