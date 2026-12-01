@@ -49,6 +49,10 @@ Gemini Storybook 是 Google Gemini 裡的一個功能，輸入一段描述，它
 
 ![gemini-storybook-result.png](gemini-storybook-result.png "Gemini Storybook 產生的繪本")
 
+產生好的繪本可以點上方的箭頭一頁一頁翻閱：
+
+![gemini-storybook-flip.gif](gemini-storybook-flip.gif "翻閱 Gemini Storybook 做好的繪本")
+
 ---
 
 ## 步驟二：修改不滿意的地方
