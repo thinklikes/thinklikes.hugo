@@ -20,6 +20,7 @@ Gemini Storybook 是 Google Gemini 裡的一個功能，輸入一段描述，它
 1. 用一段話產生繪本
 2. 修改不滿意的地方
 3. 下載成 PDF
+4. 分享繪本連結
 
 ---
 
