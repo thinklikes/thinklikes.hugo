@@ -20,6 +20,7 @@ Gemini Storybook 是 Google Gemini 裡的一個功能，輸入一段描述，它
 1. 用一段話產生繪本
 2. 修改不滿意的地方
 3. 下載成 PDF
+4. 分享繪本連結
 
 ---
 
@@ -49,6 +50,10 @@ Gemini Storybook 是 Google Gemini 裡的一個功能，輸入一段描述，它
 
 ![gemini-storybook-result.png](gemini-storybook-result.png "Gemini Storybook 產生的繪本")
 
+產生好的繪本可以點上方的箭頭一頁一頁翻閱：
+
+![gemini-storybook-flip.gif](gemini-storybook-flip.gif "翻閱 Gemini Storybook 做好的繪本")
+
 ---
 
 ## 步驟二：修改不滿意的地方
@@ -76,6 +81,20 @@ Gemini Storybook 是 Google Gemini 裡的一個功能，輸入一段描述，它
 2. 打開 PDF 從頭到尾看一次，確認每一頁的圖和文字都完整
 
 ![gemini-storybook-download.png](gemini-storybook-download.png "繪本右上角的下載圖示")
+
+---
+
+## 步驟四：分享繪本連結
+
+如果想讓親友直接在網頁上翻閱，可以分享繪本的連結：
+
+1. 在繪本上方點 **分享**
+2. 在跳出的視窗再點一次 **分享**，然後點 **複製連結**
+3. 把複製好的連結（開頭是 `g.co/gemini/share`）貼給對方
+
+要注意的是，對方的瀏覽器必須先登入 Google 帳號並能使用 Gemini，才看得到繪本內容。如果對方沒有 Google 帳號，或是不方便登入，建議改傳步驟三下載的 PDF。
+
+另外，拿到連結的人都能打開這本繪本，分享前請確認內容沒有不想公開的個人資料。
 
 ---
 
