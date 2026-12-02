@@ -16,7 +16,7 @@
 | 4. 審稿 | Claude（抗性思辨）＋作者 | 修正後的文章 |
 | 5. 封面 | Claude 用腳本產生 | `feature.png` |
 | 6. 定稿與合併 | 作者 | `draft = false`，PR 合併上線 |
-| 7. 粉絲團貼文 | Claude 寫，作者發 | 貼文文字 |
+| 7. 社群分享文 | Claude 寫，作者發 | FB、Threads、LINE 社群三份貼文 |
 | 8. 成效紀錄 | 作者提供數字，Claude 記錄 | `post-log.md` 新增一列 |
 
 ---
@@ -76,16 +76,17 @@ python3 scripts/make_cover.py --num <系列編號> \
 2. 更新 `CLAUDE.md` 的「目前進度」。
 3. 作者在 GitHub 合併 PR（Claude 不合併）。合併進 `master` 後 Cloudflare Pages 自動部署。
 
-## 7. 粉絲團貼文
+## 7. 社群分享文
 
-文章上線後，為粉絲團（阿清師的 AI 軟體教學）寫推廣貼文。
+文章上線後，寫 FB 粉絲團（阿清師的 AI 軟體教學）、Threads、LINE 社群三份分享文，並附發文建議。
 
-- 先給短、中、長幾個版本讓作者挑。
-- **語氣中立理性**：只陳述文章是什麼、能解決什麼、包含哪些步驟。不用「我建議」「不難」這類主觀說法，不用表情符號。
-- 中版的結構：標題列【系列名（N）文章標題】→ 工具是什麼、什麼時候會用到 → 這篇解決的問題 → 編號列出步驟 → 附截圖說明 → 連結。
-- 連結格式：`https://coder-adventure.pages.dev/posts/<系列資料夾>/<slug>/`，發文前請作者點一次確認。
-- 配圖用文章封面。
-- 草稿存在 `/mnt/project-files/drafts/fb-posts/<slug>-fb-posts.md`。
+- **FB**：語氣中立理性，只陳述文章是什麼、能解決什麼、包含哪些步驟。不用「我建議」「不難」這類主觀說法，不用表情符號。結構：標題列【系列名（N）文章標題】→ 工具是什麼、什麼時候會用到 → 這篇解決的問題 → 編號列出步驟 → 附截圖說明。**連結放第一則留言並置頂**；提醒作者別人分享時留言連結不會跟著帶出去。
+- **Threads**：輕鬆語氣，500 字以內，連結放第一則回覆。
+- **LINE 社群**：短、直接，連結放內文。
+- **連結一律加版本參數**：`https://coder-adventure.pages.dev/posts/<系列資料夾>/<slug>/?v=<發文日期 YYYYMMDD>`，例如 `?v=20261202`。LINE、FB 會快取第一次抓到的縮圖，文章若在部署完成前或修改封面前就被分享過，之後再貼還是舊圖；加上參數會被當成新網址重新抓預覽，文章照常打開。之後要重新分享（例如換了封面），把參數改成新的日期。
+- 發文前請作者點一次連結，確認正式站已更新、縮圖是文章封面。若縮圖仍不對，可用 LINE 的 [Page Poker](https://poker.line.naver.jp/) 清除快取。
+- 配圖用文章封面，或文章開頭的成品圖。三個平台都直接上傳圖片，不只靠連結預覽。
+- 草稿存在 `/mnt/project-files/drafts/social-posts/<slug>.md`，三個平台寫在同一個檔案。
 
 範例（GitHub 篇定稿）：
 
@@ -104,8 +105,10 @@ GitHub 是存放程式碼和網頁檔案的網站。使用 ChatGPT 製作網站�
 
 GitHub 介面為英文，文中標註了每個按鈕的原文，並附上操作截圖。
 
-https://coder-adventure.pages.dev/posts/ai-tools/github-signup-2fa/
+https://coder-adventure.pages.dev/posts/ai-tools/github-signup-2fa/?v=20261123
 ```
+
+（範例是舊版寫法，連結當時放在內文；現在 FB 連結改放第一則留言。）
 
 ## 8. 成效紀錄
 
@@ -123,5 +126,5 @@ https://coder-adventure.pages.dev/posts/ai-tools/github-signup-2fa/
 - [ ] `feature.png` 用腳本產生，灰色標籤＋品牌色圖示，左下角是網站目前的電腦人像 icon
 - [ ] `draft = false`、日期正確、`CLAUDE.md` 進度已更新
 - [ ] PR 由作者合併
-- [ ] 粉絲團貼文語氣中立，連結作者已確認
+- [ ] 三平台分享文已寫，連結加了 `?v=` 參數，作者已確認縮圖正確
 - [ ] 貼文編號與成效已記錄
