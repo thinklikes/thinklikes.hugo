@@ -26,7 +26,7 @@
 3. 文章內不放系列規劃；**下集預告有條件允許**：僅在該篇內容寫不完、有未收尾的內容要留到下一篇時，才可在文中輕量帶過（只講未寫完的內容，不承諾題目與時程）。規劃文件的章節表不必照著做；文末固定加註「*本文由 AI 輔助潤稿*」。
 4. 每篇檢查 `docs/rag-series-plan.md` 的「寫作原則」與「排版與風格偏好」清單。
 
-## 目前進度（2026-11-23 更新）
+## 目前進度（2026-12-02 更新）
 
 - 第 1 篇已發布（2026-08-07）。
 - **第 2 篇已發布（2026-11-12，`draft = false`，PR #8 已合併）**（故事篇「沒有珍珠的奶茶不是珍珠奶茶，沒有資料的知識庫不是知識庫」）：兩個惡夢（寫入被拒、搜不到）加小結已成稿；top-k 漏資訊與調降重複判斷門檻移出，留給下一篇。小結由作者改寫（結論：建立 RAG 需要公司上下齊心協力，末尾預告服務啟用前的其他障礙，屬「寫不完」條件下的預告），不加「學到一課」、不收加薪哏。
@@ -37,6 +37,6 @@
 - **下一篇構想（暫列第 3 篇，未動筆）**：無意中發現 SBE，整理出知識庫指引（A 篇）；QA 工作流（TARS）另開 B 篇。大綱草案與待補素材見規劃文件「第 3 篇（暫，構想中）」。第 2 篇小結的預告句與此篇的落差，作者決定先不處理。
 - **新系列「AI 省時小工具」**（給不懂技術的讀者，`content/posts/ai-tools/`）：第 1 篇 LINE 貼圖上架教學已發布（2026-11-16，`draft = false`，PR #10 已合併）。2026-11-25 抗性思辨審查後補上：第一次登錄創作者、「使用 AI」設定與 AI 圖規定、退件常見原因、審查準則連結，步驟五拆成五、六兩步，並預留 9 張截圖位置（固定檔名，見 PR #16）。2026-11-26 作者補齊截圖：範例角色改為卡皮巴拉＋黑頭凱克鸚鵡，切圖到打包在同一個 ChatGPT 對話完成、只下載一次，上架改用電腦網頁（手機版網頁沒有新增功能），按鈕名稱依實際畫面（上傳壓縮檔、送出申請、是否使用AI 在販售資訊）。前言暫用九宮格圖（`line-sticker-sample.png`），貼圖上架後換成貼圖小舖畫面。兩篇封面（`feature.png`）都由 `scripts/make_cover.py` 產生（白底、灰色系列標籤、思源黑體 Bold、圖示用工具品牌色）。第 2 篇 GitHub 註冊與開啟 2FA 教學（`content/posts/ai-tools/github-signup-2fa/`）已發布（2026-11-23，`draft = false`，PR #11 已合併）。粉絲團推廣貼文（中立版）草稿在 `/mnt/project-files/drafts/fb-posts/`，貼文編號 002。第 3 篇「用 ChatGPT 串接 GitHub 做個人網站」（`content/posts/ai-tools/chatgpt-github-pages-website/`）`draft = false` 供 preview 站檢視，流程依作者提供的教學（預設 ChatGPT 可直接推送 commit），Repository 用 `帳號.github.io` 自動上線，文中不提 GitHub Pages 名詞，截圖齊全（作者實測 ChatGPT 可直接推送到 main）；封面新增 `web` 圖示（GitHub 藍 0969da）。
 - **AI 省時小工具（4）Gemini Storybook 繪本教學**（`content/posts/ai-tools/gemini-storybook-picture-book/`，PR #21，`draft = false` 供 preview）：2026-11-30 作者決定把原 Portaly 篇拆開，繪本製作獨立成這篇先上。範例主角是作者的黑頭凱克鸚鵡小麥，繁中提示詞，免費帳號可用，右上角原生下載按鈕下載 PDF。開頭用繪本封面圖、作者心得已補，【作者補】已清空，待作者確認合併。封面圖示新增 `book`（4285f4）。
-- **AI 省時小工具（5）Portaly 教學**（`content/posts/ai-tools/portaly-digital-product/`，分支 `claude/portaly-digital-product`，另開 PR）：免費方案做個人頁＋上架繪本電子書，步驟一改為把檔案放雲端並連到第 4 篇。官方費率：基本 12%、頂級 NT$219/月 6%，提款費 NT$150。待作者補：demo GIF、商品內容欄位、拖曳區塊、購買證明截圖，金流審核與提款流程。延後的 Make + LINE（PR #19）順延為 6。
+- **AI 省時小工具（5）Portaly 教學**（`content/posts/ai-tools/portaly-digital-product/`，PR #22，`draft = false`，日期 2026-12-02）：2026-12-02 作者決定改為**全程手機操作**（標題、封面強調手機，不放電腦操作說明）。免費方案做個人頁＋上架第 4 篇的繪本，作者不實際開店：不寫賣出心得，金流審核改連官方檢查清單，文末不放聯絡方式；開頭 demo 用個人頁截圖（不做 GIF）。手機實際流程：主頁底部「新增區塊」→ 直接選「數位商品」即建立區塊；開啟商品在區塊編輯→基本設定；商品內容選「雲端連結」。官方費率：基本 12%、頂級 NT$219/月 6%，提款費 NT$150。截圖齊全，待作者確認合併。延後的 Make + LINE（PR #19）順延為 6。
 - **網站 icon 統一用「一個人使用電腦」那張**（`assets/img/avatar.png`）：favicon、apple-touch-icon、作者頭像、og:image、封面左下角頭像（`scripts/cover-avatar.png`）都用它，不用戴耳機的卡通頭像（PR #15）。
 - side project 下一個里程碑：手刻 RAG 開工（Ollama + Chroma 跑起來）。
