@@ -1,6 +1,6 @@
 +++
 date = '2026-12-04'
-draft = true
+draft = false
 title = 'AI 省時小工具（8） - 免費額度用完也不中斷：讓三個 AI 輪流幫你排好一趟旅行'
 description = '用一頁 Notion 當交接本，讓 Claude、ChatGPT、Gemini 的免費版輪流接手同一份旅遊行程，一個額度用完就換下一個，進度不會斷。'
 tags = ['Notion', 'ChatGPT', 'Gemini', 'Claude']
