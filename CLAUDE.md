@@ -26,7 +26,7 @@
 3. 文章內不放系列規劃；**下集預告有條件允許**：僅在該篇內容寫不完、有未收尾的內容要留到下一篇時，才可在文中輕量帶過（只講未寫完的內容，不承諾題目與時程）。規劃文件的章節表不必照著做；文末固定加註「*本文由 AI 輔助潤稿*」。
 4. 每篇檢查 `docs/rag-series-plan.md` 的「寫作原則」與「排版與風格偏好」清單。
 
-## 目前進度（2026-12-02 更新）
+## 目前進度（2026-12-05 更新）
 
 - 第 1 篇已發布（2026-08-07）。
 - **第 2 篇已發布（2026-11-12，`draft = false`，PR #8 已合併）**（故事篇「沒有珍珠的奶茶不是珍珠奶茶，沒有資料的知識庫不是知識庫」）：兩個惡夢（寫入被拒、搜不到）加小結已成稿；top-k 漏資訊與調降重複判斷門檻移出，留給下一篇。小結由作者改寫（結論：建立 RAG 需要公司上下齊心協力，末尾預告服務啟用前的其他障礙，屬「寫不完」條件下的預告），不加「學到一課」、不收加薪哏。
@@ -39,5 +39,6 @@
 - **AI 省時小工具（4）Gemini Storybook 繪本教學**（`content/posts/ai-tools/gemini-storybook-picture-book/`，PR #21，`draft = false` 供 preview）：2026-11-30 作者決定把原 Portaly 篇拆開，繪本製作獨立成這篇先上。範例主角是作者的黑頭凱克鸚鵡小麥，繁中提示詞，免費帳號可用，右上角原生下載按鈕下載 PDF。開頭用繪本封面圖、作者心得已補，【作者補】已清空，待作者確認合併。封面圖示新增 `book`（4285f4）。
 - **AI 省時小工具（5）Portaly 教學**（`content/posts/ai-tools/portaly-digital-product/`，PR #22，`draft = false`，日期 2026-12-02）：2026-12-02 作者決定改為**全程手機操作**（標題、封面強調手機，不放電腦操作說明）。免費方案做個人頁＋上架第 4 篇的繪本，作者不實際開店：不寫賣出心得，金流審核改連官方檢查清單，文末不放聯絡方式；開頭 demo 用個人頁截圖（不做 GIF）。手機實際流程：主頁底部「新增區塊」→ 直接選「數位商品」即建立區塊；開啟商品在區塊編輯→基本設定；商品內容選「雲端連結」。官方費率：基本 12%、頂級 NT$219/月 6%，提款費 NT$150。截圖齊全，待作者確認合併。延後的 Make + LINE（PR #19）順延為 6。
 - **AI 省時小工具（6）LINE Bot 自動回話教學**（PR #19，`content/posts/ai-tools/line-reply-bot/`，`draft = false` 供 preview）：2026-12-04 作者決定拆成兩篇，這篇只做「Make 接收訊息 → Send a Reply Message 自動回覆」，不含試算表、Router、圖文選單。截圖由作者陸續提供（敏感資訊打馬賽克、圖放在對應步驟正下方）。Your user ID 步驟已刪除（Make 的 LINE 連線只要 token）。報名收集改為第 7 篇，另一串處理，素材在 `/mnt/project-files/line-signup-bot/part2/`。封面圖示 `chat`（LINE 綠 06c755）。
+- **AI 省時小工具（7）LINE Bot 依關鍵字回覆**（`content/posts/ai-tools/line-bot-keyword-reply/`，`draft = false` 供 preview）：2026-12-05 作者決定 Router 寫成第 7 篇，接在第 6 篇後面；原第 7 篇報名收集（PR #25）往後延，編號之後要改成 8（PR #25 本身未改動）。做法：Watch Events 與 Send a Reply Message 中間 Add a router，每個關鍵字一條路線（篩選條件 Message: Text Contains），原本的回覆改成備用路線回提示選單。文中說明 LINE 內建自動回應訊息只能完全一致比對、回覆固定內容，什麼時候用內建就夠。封面新增 `route` 圖示（LINE 綠 06c755）。截圖與 demo GIF 待作者補。
 - **網站 icon 統一用「一個人使用電腦」那張**（`assets/img/avatar.png`）：favicon、apple-touch-icon、作者頭像、og:image、封面左下角頭像（`scripts/cover-avatar.png`）都用它，不用戴耳機的卡通頭像（PR #15）。
 - side project 下一個里程碑：手刻 RAG 開工（Ollama + Chroma 跑起來）。
