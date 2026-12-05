@@ -100,7 +100,16 @@ def icon_book(d, cx, cy, c):
         d.line([(cx + 92, y), (cx + 32, y + 12)], fill="white", width=10)
 
 
-ICONS = {"lock": icon_lock, "sticker": icon_sticker, "web": icon_web, "menu": icon_menu, "chat": icon_chat, "shop": icon_shop, "book": icon_book}
+def icon_route(d, cx, cy, c):
+    """分岔路線：左邊一個點分成三條線，代表依關鍵字走不同路。"""
+    x0, x1 = cx - 85, cx + 70
+    d.ellipse([x0 - 30, cy - 30, x0 + 30, cy + 30], fill=c)
+    for dy in (-80, 0, 80):
+        d.line([(x0, cy), (x0 + 60, cy), (x1 - 40, cy + dy), (x1, cy + dy)], fill=c, width=16, joint="curve")
+        d.rounded_rectangle([x1, cy + dy - 24, x1 + 48, cy + dy + 24], 12, fill=c)
+
+
+ICONS = {"lock": icon_lock, "sticker": icon_sticker, "web": icon_web, "menu": icon_menu, "chat": icon_chat, "shop": icon_shop, "book": icon_book, "route": icon_route}
 
 
 def main():
