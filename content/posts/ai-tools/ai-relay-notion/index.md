@@ -8,7 +8,7 @@ topics = ['AI 省時小工具']
 +++
 
 ![ai-relay-notion-demo.gif](ai-relay-notion-demo.gif "三個 AI 輪流在同一頁 Notion 上接手行程")
-<!-- 錄影：同一頁 Notion「台南三天兩夜」的交接本，先看到 Claude 寫好的行程初稿，接著 Gemini 補上交通時間，最後 ChatGPT 整理成出發前清單。可以加速播放，30 秒內為佳 -->
+<!-- 錄影：同一頁 Notion「台南三天兩夜」的交接本，先看到 Claude 寫好的行程初稿，接著 Gemini 透過 Gmail 回信補上交通時間（可帶到收件匣一眼），最後 ChatGPT 整理成出發前清單。可以加速播放，30 秒內為佳 -->
 
 ## 前言
 
@@ -29,6 +29,7 @@ topics = ['AI 省時小工具']
 - 一台電腦（第一次連接 Notion 的設定在電腦網頁上操作較為順暢）
 - Notion 帳號（免費方案即可）
 - ChatGPT、Gemini、Claude 三個帳號（都用免費版）
+- 一個 Gmail 信箱（Gemini 接手時用來收交接本）
 
 三個 AI 和 Notion 的連接方式不一樣：
 
@@ -36,9 +37,9 @@ topics = ['AI 省時小工具']
 | --- | --- | --- |
 | Claude | 連接器（Connectors）直接讀寫 | 可以 |
 | ChatGPT | 外掛（Plugins）直接讀寫 | 可以 |
-| Gemini | 沒有 Notion 連接，改用複製貼上 | 可以 |
+| Gemini | 沒有 Notion 連接，改用 Gmail 收發交接本 | 可以 |
 
-Gemini 目前沒有可以連接 Notion 的功能，所以輪到它的時候，要自己把 Notion 的內容複製過去，再把結果貼回來。多兩個動作，不影響接力。
+Gemini 目前沒有可以連接 Notion 的功能，但它讀得到你的 Gmail。所以輪到 Gemini 的時候，改成用信件交接：Claude 把交接本寄到你的信箱，Gemini 從信箱讀出來接手，做完再回信；最後由 Claude 把回信內容寫回 Notion。全程不用複製貼上，你只要在 Gmail 按幾次「傳送」。
 
 ---
 
@@ -101,25 +102,48 @@ Claude 要寫入 Notion 之前，會跳出確認視窗，按 **允許** 就好�
 
 ---
 
-## 步驟三：Gemini 用複製貼上接手，補交通時間
+## 步驟三：Gemini 用信件接手，補交通時間
 
-Gemini 讀不到 Notion，所以這一步用複製貼上：
+這一步分成三段：Claude 寄出交接本、Gemini 讀信接手並回信、Claude 把回信寫回 Notion。
 
-1. 在 Notion 的交接本頁面，點一下內文，按兩次 `Ctrl + A`（Mac 是 `Cmd + A`）選取整頁，再按 `Ctrl + C` 複製
-2. 打開 [Gemini](https://gemini.google.com/)，在輸入框輸入下面這段，再把剛剛複製的內容貼在後面送出
+### 3-1：請 Claude 把交接本寄到你的信箱
+
+1. 在 Claude 的 **Customize** > **Connectors** 找到 **Gmail**，按 **Connect**，用自己的 Google 帳號登入並允許存取
+2. 回到步驟二的對話，輸入：
 
 ```text
-以下是一份交接本。請照上面的交接規則，完成「下一步」寫的事情。這次的工作是：用 Google 地圖查每天景點之間的開車時間，標在行程裡，太趕的地方請調整。
-最後請只輸出要新增到「工作紀錄」的內容，以及更新後的「目前進度」和「下一步」。
-
-【貼上交接本的內容】
+請把「交接本：【台南三天兩夜】」整頁的內容，用 Gmail 寫成一封信寄給我自己，主旨是「【交接本】台南三天兩夜」。
 ```
 
-3. Gemini 回覆之後，點回覆下方的 **複製** 圖示
-4. 回到 Notion，貼在「工作紀錄」的最下面，再照 Gemini 的回覆把「目前進度」和「下一步」改掉
+3. Claude 會在 Gmail 建好這封信。如果它只建了草稿，到 Gmail 的 **草稿** 打開那封信，按 **傳送**
 
-![gemini-relay-paste.png](gemini-relay-paste.png "把 Gemini 的回覆貼回 Notion")
-<!-- 截圖：左邊 Gemini 的回覆（紅框標出複製圖示），右邊 Notion 工作紀錄多了 Gemini 的一段 -->
+![claude-gmail-handoff.png](claude-gmail-handoff.png "Claude 建好的交接本信件")
+<!-- 截圖：Gmail 收件匣裡主旨「【交接本】台南三天兩夜」的信件，內容是交接本全文（Email 請打馬賽克） -->
+
+### 3-2：Gemini 讀信接手，做完回信
+
+1. 打開 [Gemini](https://gemini.google.com/)，第一次使用時到 **設定** > **連結的應用程式**（Connected Apps），確認 **Google Workspace** 是開啟的
+2. 在輸入框輸入：
+
+```text
+@Gmail 找到主旨是「【交接本】台南三天兩夜」的最新一封信，照信裡的交接規則接手。這次的工作是：用 Google 地圖查每天景點之間的開車時間，標在行程裡，太趕的地方請調整。
+做完之後，請用 Gmail 回覆這封信，回信內容只寫要新增到「工作紀錄」的部分，以及更新後的「目前進度」和「下一步」，署名 Gemini。
+```
+
+3. Gemini 會先顯示回信的內容，確認沒問題後按 **傳送**。如果它只建了草稿，同樣到 Gmail 的草稿匣打開再傳送
+
+![gemini-gmail-reply.png](gemini-gmail-reply.png "Gemini 讀完交接本後準備回信")
+<!-- 截圖：Gemini 對話中，讀取 Gmail 交接本後顯示的回信內容，紅框標出傳送按鈕（Email 請打馬賽克） -->
+
+### 3-3：請 Claude 把 Gemini 的回信寫回 Notion
+
+回到 Claude，輸入：
+
+```text
+請用 Gmail 找到主旨「【交接本】台南三天兩夜」裡 Gemini 的最新回信，把內容寫回 Notion 的交接本：新增到「工作紀錄」最下面，並更新「目前進度」和「下一步」。
+```
+
+寫完之後打開 Notion，就會看到工作紀錄多了 Gemini 的那一段。
 
 ---
 
@@ -145,7 +169,7 @@ ChatGPT 要寫入 Notion 時，同樣會先請你確認。
 ![chatgpt-notion-result.png](chatgpt-notion-result.png "ChatGPT 把待辦清單寫回 Notion")
 <!-- 截圖：ChatGPT 對話中顯示已讀取並更新 Notion 頁面的回覆，或 Notion 工作紀錄裡 ChatGPT 寫入的待辦清單 -->
 
-如果 ChatGPT 回覆說沒辦法寫入，就請它把結果直接回覆在對話裡，再照步驟三的方法複製貼回 Notion。
+如果 ChatGPT 回覆說沒辦法寫入，就請它把結果直接回覆在對話裡，再請 Claude 寫回 Notion，或自己複製貼到「工作紀錄」最下面。
 
 ---
 
@@ -157,13 +181,14 @@ ChatGPT 要寫入 Notion 時，同樣會先請你確認。
 請用 Notion 打開「交接本：【頁面名稱】」，照交接規則接手。
 ```
 
-Gemini 則是複製整頁貼過去，再把回覆貼回來。
+輪到 Gemini 時，照步驟三的三句話走一次：Claude 寄信、Gemini 讀信回信、Claude 寫回 Notion。
 
 | 狀況 | 怎麼處理 |
 | --- | --- |
 | AI 說找不到頁面 | 把 Notion 頁面的網址貼給它：請打開這一頁【網址】 |
 | AI 沒有照交接規則，直接蓋掉前面的內容 | 請只在「工作紀錄」最下面新增內容，不要修改或刪除別人寫的部分。 |
 | 工作紀錄太長，AI 讀得很慢 | 請把工作紀錄整理成一段摘要，放在「目前進度」，舊的紀錄移到頁面最下面的「封存」區塊。 |
+| Gemini 說找不到信 | 確認信已經寄出（不是停在草稿匣），並在 Gemini 的連結的應用程式裡開啟 Google Workspace |
 | 不知道該換哪一個 | 哪一個還有額度就用哪一個，交接本會告訴它做到哪裡 |
 
 ---
