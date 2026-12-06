@@ -7,8 +7,6 @@ tags = ['Notion', 'Gmail', 'ChatGPT', 'Gemini', 'Claude']
 topics = ['AI 省時小工具']
 +++
 
-![ai-relay-notion-demo.gif](ai-relay-notion-demo.gif "三個 AI 在同一頁 Notion 上輪流接成語")
-
 ## 前言
 
 某天看著手機裡的 Claude、ChatGPT、Gemini，我突然冒出一個念頭：如果讓這三個 AI 一起玩成語接龍，會是什麼畫面？
