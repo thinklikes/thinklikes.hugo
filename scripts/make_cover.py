@@ -100,6 +100,21 @@ def icon_book(d, cx, cy, c):
         d.line([(cx + 92, y), (cx + 32, y + 12)], fill="white", width=10)
 
 
+def icon_relay(d, cx, cy, c):
+    """交接本：一頁筆記加上循環箭頭，代表多個 AI 輪流接手同一頁。"""
+    d.rounded_rectangle([cx - 80, cy - 105, cx + 80, cy + 105], 20, fill=c)
+    for i in range(4):
+        y = cy - 60 + i * 34
+        d.line([(cx - 50, y), (cx + (50 if i < 3 else 10), y)], fill="white", width=12)
+    # 右下角的循環箭頭徽章
+    bx, by = cx + 80, cy + 85
+    d.ellipse([bx - 52, by - 52, bx + 52, by + 52], fill="white")
+    d.arc([bx - 34, by - 34, bx + 34, by + 34], 200, 340, fill=c, width=12)
+    d.arc([bx - 34, by - 34, bx + 34, by + 34], 20, 160, fill=c, width=12)
+    d.polygon([(bx + 26, by - 34), (bx + 46, by - 6), (bx + 14, by - 4)], fill=c)
+    d.polygon([(bx - 26, by + 34), (bx - 46, by + 6), (bx - 14, by + 4)], fill=c)
+
+
 def icon_route(d, cx, cy, c):
     """分岔路線：左邊一個點分成三條線，代表依關鍵字走不同路。"""
     x0, x1 = cx - 85, cx + 70
@@ -109,7 +124,7 @@ def icon_route(d, cx, cy, c):
         d.rounded_rectangle([x1, cy + dy - 24, x1 + 48, cy + dy + 24], 12, fill=c)
 
 
-ICONS = {"lock": icon_lock, "sticker": icon_sticker, "web": icon_web, "menu": icon_menu, "chat": icon_chat, "shop": icon_shop, "book": icon_book, "route": icon_route}
+ICONS = {"lock": icon_lock, "sticker": icon_sticker, "web": icon_web, "menu": icon_menu, "chat": icon_chat, "shop": icon_shop, "book": icon_book, "relay": icon_relay, "route": icon_route}
 
 
 def main():

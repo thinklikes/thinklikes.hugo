@@ -1,7 +1,7 @@
 +++
 date = '2026-12-05'
 draft = false
-title = 'AI 省時小工具（7） - 不用寫程式：讓 LINE Bot 看關鍵字回不同的話'
+title = 'AI 省時小工具（8） - 不用寫程式：讓 LINE Bot 看關鍵字回不同的話'
 description = '接續上一篇的 LINE Bot，用 Make 的 Router 分岔：客人問營業時間就回營業時間、問地址就回地址，其他訊息回一份提示選單。'
 tags = ['LINE 官方帳號', 'LINE Bot', 'Make']
 topics = ['AI 省時小工具']
