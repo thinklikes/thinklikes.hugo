@@ -11,11 +11,11 @@
 | 階段 | 誰做 | 產出 |
 |---|---|---|
 | 1. 題目評估 | Claude 提出，作者決定 | 保留／候補／刷掉 |
-| 2. 草稿 | Claude | `index.md`（`draft = true`）＋ PR |
+| 2. 草稿 | Claude | `index.md`（`draft = false`）＋ PR |
 | 3. 截圖 | 作者截圖，Claude 處理 | 打馬賽克、加醒目框的圖片 |
 | 4. 審稿 | Claude（抗性思辨）＋作者 | 修正後的文章 |
 | 5. 封面 | Claude 用腳本產生 | `feature.png` |
-| 6. 定稿與合併 | 作者 | `draft = false`，PR 合併上線 |
+| 6. 定稿與合併 | 作者 | PR 合併上線 |
 | 7. 社群分享文 | Claude 寫，作者發 | FB、Threads、LINE 社群三份貼文 |
 | 8. 成效紀錄 | 作者提供數字，Claude 記錄 | `post-log.md` 新增一列 |
 
@@ -72,7 +72,7 @@ python3 scripts/make_cover.py --num <系列編號> \
 
 ## 6. 定稿與合併
 
-1. 作者確認內容後，把 front matter 的 `draft` 改成 `false`，`date` 改成發布日。
+1. 作者確認內容後，把 front matter 的 `date` 改成發布日（`draft` 在分支上已經是 `false`）。
 2. 更新 `CLAUDE.md` 的「目前進度」。
 3. 作者在 GitHub 合併 PR（Claude 不合併）。合併進 `master` 後 Cloudflare Pages 自動部署。
 

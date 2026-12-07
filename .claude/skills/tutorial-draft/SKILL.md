@@ -57,7 +57,7 @@ Front matter：
 ```toml
 +++
 date = 'YYYY-MM-DD'
-draft = true
+draft = false
 title = '<系列名>（N） - <讀者要解決的問題>'
 description = '<80 字內，講讀者看完能做到什麼>'
 tags = ['<工具名>', '<主題>']
@@ -66,7 +66,7 @@ topics = ['<系列名>']
 ```
 
 - 系列名與編號：沿用現有系列（目前有 `AI 省時小工具`）。題目不屬於任何系列，或作者另開「基礎教學」系列時，先問作者，不要自己決定。
-- 一律 `draft = true`，作者定稿後才改。
+- 在分支上一律直接寫 `draft = false`（2026-12-07 作者規則），Cloudflare Pages 的分支預覽才看得到文章；是否上線由作者合併 PR 決定。
 
 段落順序（每個 `##` 區塊結尾加 `---`）：
 
@@ -138,4 +138,4 @@ python3 scripts/make_cover.py --num 2 --title "註冊 GitHub" --title "開啟兩
    - [ ] 每張圖都有固定檔名、圖說與截圖註解，PR 清單與文中一致
    - [ ] 個資畫面都有打馬賽克提醒
    - [ ] 標點全形、沒有 AI 腔開場與空洞總結
-   - [ ] `draft = true`，文末有「本文由 AI 輔助潤稿」
+   - [ ] `draft = false`，文末有「本文由 AI 輔助潤稿」
