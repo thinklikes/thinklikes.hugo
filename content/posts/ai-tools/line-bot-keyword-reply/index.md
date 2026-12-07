@@ -7,8 +7,8 @@ tags = ['LINE 官方帳號', 'LINE Bot', 'Make']
 topics = ['AI 省時小工具']
 +++
 
-![line-bot-keyword-reply-demo.gif](line-bot-keyword-reply-demo.gif "做好之後，官方帳號依關鍵字回覆的樣子")
-<!-- GIF：手機打開官方帳號聊天室 → 傳「你好」→ 官方帳號回覆提示選單 → 傳「請問營業時間」→ 回覆營業時間 → 傳「地址在哪」→ 回覆地址（錄影腳本見 PR 說明） -->
+![two-roads-unsplash.jpg](two-roads-unsplash.jpg "Photo by Jens Lelie on Unsplash")
+<!-- 圖片：Unsplash「two roads between trees」（https://unsplash.com/photos/two-roads-between-trees-u0vgcIOQG08），下載後存成 two-roads-unsplash.jpg，寬度 1600 左右即可 -->
 
 ## 前言
 
@@ -207,6 +207,13 @@ Contains 會分大小寫，設「menu」的話，客人打「Menu」不會符合
 **一個關鍵字想接受好幾種說法，例如「地址」和「在哪」？**
 
 在篩選條件下方點 **Add OR rule**，再加一個 Condition，設 **Message: Text**、**Contains**、「在哪」。兩個條件符合其中一個，就會走這條路線。
+
+---
+
+## 完成的樣子
+
+![line-bot-keyword-reply-demo.gif](line-bot-keyword-reply-demo.gif "做好之後，官方帳號依關鍵字回覆的樣子")
+<!-- GIF：手機打開官方帳號聊天室 → 傳「你好」→ 官方帳號回覆提示選單 → 傳「請問營業時間」→ 回覆營業時間 → 傳「地址在哪」→ 回覆地址。檔案請控制在 1MB 以內 -->
 
 ---
 
