@@ -1,0 +1,8 @@
+{{/* 滿版圖片：寬度和瀏覽器一樣寬。用法：{{< full-bleed src="檔名.jpg" alt="說明" caption="圖說（可用 Markdown）" >}}
+     直接輸出原檔，不經 Hugo 縮圖，避免拖慢建置；放進文章前請先把圖片縮到寬 2000 左右。 */}}
+{{- $src := .Get "src" -}}
+{{- $img := .Page.Resources.GetMatch $src -}}
+<figure class="full-bleed">
+  <img src="{{ with $img }}{{ .RelPermalink }}{{ else }}{{ $src }}{{ end }}" alt="{{ .Get "alt" }}"{{ with $img }} width="{{ .Width }}" height="{{ .Height }}"{{ end }} />
+  {{- with .Get "caption" }}<figcaption class="text-center">{{ . | markdownify }}</figcaption>{{ end }}
+</figure>

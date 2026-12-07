@@ -7,8 +7,7 @@ tags = ['LINE 官方帳號', 'LINE Bot', 'Make']
 topics = ['AI 省時小工具']
 +++
 
-![two-roads-unsplash.jpg](two-roads-unsplash.jpg "Photo by Jens Lelie on Unsplash")
-<!-- 圖片：Unsplash「two roads between trees」（https://unsplash.com/photos/two-roads-between-trees-u0vgcIOQG08），下載後存成 two-roads-unsplash.jpg，寬度 1600 左右即可 -->
+{{< full-bleed src="two-roads-unsplash.jpg" alt="樹林裡一條路分成兩條" caption="Photo by [Jens Lelie](https://unsplash.com/@madebyjens) on [Unsplash](https://unsplash.com/photos/two-roads-between-trees-u0vgcIOQG08)" >}}
 
 ## 前言
 
