@@ -139,15 +139,15 @@ LINE 官方帳號的後台本身就有「自動回應訊息」，可以設定關
 ![make-router-keyword-reply.png](make-router-keyword-reply.png "填好 Reply Token 和營業時間的回覆")
 
 6. 點 **Save**
-7. 點 Router 和這個新方塊之間的連接線，設定篩選條件：
+7. 點 Router 和這個新方塊之間的連接線，在「Set up a filter」視窗設定篩選條件：
    - **Label**：營業時間
+   - 「Set the route as a fallback」維持 **No**
    - **Condition**：點選 **Events[]** 裡的 **Message: Text**
    - 比較方式選 **Text operators** 裡的 **Contains**
    - 下方填「營業時間」
 8. 點 **Save**
 
-![make-router-filter-contains.png](make-router-filter-contains.png "設定「營業時間」的篩選條件")
-<!-- 截圖：Make 的 Filter 設定視窗，Label 為「營業時間」，Condition 為 Message: Text、Contains、營業時間 -->
+![make-router-filter-contains.png](make-router-filter-contains.png "Condition 點選 Message: Text，比較方式選 Contains，再填入關鍵字")
 
 比較方式選 Contains，客人打「營業時間」「請問營業時間」「你們營業時間是幾點」都會走這條路線。
 
