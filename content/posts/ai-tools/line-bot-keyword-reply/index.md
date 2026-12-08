@@ -112,6 +112,8 @@ LINE 官方帳號的後台本身就有「自動回應訊息」，可以設定關
 例如：請問營業時間
 ```
 
+![make-router-fallback-text.png](make-router-fallback-text.png "備用路線的回覆改成提示選單")
+
 4. 點 **Save**
 
 ---
