@@ -9,6 +9,9 @@ enableRobotsTXT = true
 hasCJKLanguage = true
 summaryLength = 70
 
+# 圖片多的文章在 Cloudflare Pages 上第一次縮圖會超過預設 30 秒逾時
+timeout = "180s"
+
 [pagination]
 pagerSize = 10
 
