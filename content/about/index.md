@@ -1,6 +1,6 @@
 +++
 date = '2025-04-18T12:37:46+08:00'
-lastmod = '2026-11-25'
+lastmod = '2026-12-08'
 draft = false
 title = '關於我'
 description = '一個寫程式寫到中年的 CRUD 工程師，在公司裡從零建立 AI 應用，順手把過程寫下來。'
@@ -35,6 +35,9 @@ showAuthor = true
 - GitHub：[thinklikes](https://github.com/thinklikes)
 - 個人網站：[thinklikes.github.io](https://thinklikes.github.io/)
 - Email：[thinklikes@gmail.com](mailto:thinklikes@gmail.com)
+- LINE 官方帳號：用 LINE 掃描下方 QR code 加入好友
+
+<img src="https://qr-official.line.me/gs/M_tvt9285t_GW.png?oat_content=qr" alt="LINE 官方帳號 QR code" width="180">
 
 ---
 
