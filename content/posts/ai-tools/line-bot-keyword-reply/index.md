@@ -96,9 +96,9 @@ LINE 官方帳號的後台本身就有「自動回應訊息」，可以設定關
 1. 點 Router 和 Send a Reply Message 之間的連接線，跳出「Set up a filter」設定視窗
 2. **Label** 填「其他訊息」，下方「Set the route as a fallback」（設為備用路線）選 **Yes**，**Condition** 留空，點 **Save**
 
-![make-router-fallback.png](make-router-fallback.png "把原本的路線設成備用路線")
+![make-router-fallback.png](make-router-fallback.png "設成備用路線，Save 之後連接線上會標出 fallback")
 
-設好之後，Router 上這條路線會出現一個特別的箭頭圖示，代表它是備用路線。
+存好之後，這條連接線上會標出「fallback｜其他訊息」，代表它是備用路線。
 
 3. 點開這條路線上的 Send a Reply Message，把 **Messages** 裡 **Text** 欄位原本的內容刪掉，換成下面的提示選單，**Reply Token** 不用動
 
@@ -158,7 +158,7 @@ LINE 官方帳號的後台本身就有「自動回應訊息」，可以設定關
 完成後，整個情境會長這樣：
 
 ![make-router-scenario-overview.png](make-router-scenario-overview.png "完成後的 Make 情境")
-<!-- 截圖：Make 情境全貌：Watch Events → Router → 四條路線：營業時間、地址、價格各接一個 Send a Reply Message；其他訊息（備用路線，有箭頭圖示）接原本的 Send a Reply Message -->
+<!-- 截圖：Make 情境全貌：Watch Events → Router → 四條路線：營業時間、地址、價格各接一個 Send a Reply Message；其他訊息（備用路線，標有 fallback）接原本的 Send a Reply Message -->
 
 {{< alert >}}
 關鍵字之間不要互相包含，例如不要同時設「價格」和「價格表」。客人的訊息同時符合兩條路線時，兩條都會執行，但每則訊息只能回覆一次，第二條會失敗。
