@@ -93,11 +93,10 @@ LINE 官方帳號的後台本身就有「自動回應訊息」，可以設定關
 
 原本這條路線會把客人的話重複一次，我們把它改成「都沒有符合關鍵字時」才走的備用路線，回覆一份提示選單。
 
-1. 點 Router 和 Send a Reply Message 之間的連接線，跳出篩選條件的設定視窗
-2. **Label** 填「其他訊息」，備用路線（**Fallback route**）選 **Yes**，點 **Save**
+1. 點 Router 和 Send a Reply Message 之間的連接線，跳出「Set up a filter」設定視窗
+2. **Label** 填「其他訊息」，下方「Set the route as a fallback」（設為備用路線）選 **Yes**，**Condition** 留空，點 **Save**
 
 ![make-router-fallback.png](make-router-fallback.png "把原本的路線設成備用路線")
-<!-- 截圖：Make 的 Filter 設定視窗，Label 填「其他訊息」，Fallback route 選 Yes（欄位名稱請對照實際畫面調整） -->
 
 設好之後，Router 上這條路線會出現一個特別的箭頭圖示，代表它是備用路線。
 
