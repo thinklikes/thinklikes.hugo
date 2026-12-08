@@ -81,10 +81,9 @@ LINE 官方帳號的後台本身就有「自動回應訊息」，可以設定關
 ## 步驟一：在兩個方塊中間加入 Router
 
 1. 登入 [Make](https://www.make.com/)，打開上一篇做好的情境，先把右上角的情境開關關掉，改好之後再打開
-2. 在 Watch Events 和 Send a Reply Message 之間的連接線上按右鍵，選 **Add a router**
+2. 在 Watch Events 和 Send a Reply Message 之間的連接線上按右鍵，選 **Add router**
 
-![make-router-add.png](make-router-add.png "在連接線上按右鍵，選 Add a router")
-<!-- 截圖：Make 情境編輯畫面，在 Watch Events 和 Send a Reply Message 之間的連接線按右鍵，選單裡標出 Add a router -->
+![make-router-add.png](make-router-add.png "在連接線上按右鍵選 Add router，兩個方塊中間會多出一個 Router")
 
 加好之後，兩個方塊中間會多一個 Router，原本的 Send a Reply Message 變成 Router 的第一條路線。
 
@@ -229,7 +228,6 @@ Contains 會分大小寫，設「menu」的話，客人打「Menu」不會符合
 - [Router｜Make Help Center](https://help.make.com/router)
 - [How features use credits｜Make Help Center](https://help.make.com/how-features-use-credits)
 - [LINE｜Make Apps Documentation](https://apps.make.com/line)
-- [自動回應｜LINE官方帳號 支援中心](https://help2.line.me/official_account_tw/web/categoryId/200000669/3/pc?lang=zh-Hant)
 
 ---
 
