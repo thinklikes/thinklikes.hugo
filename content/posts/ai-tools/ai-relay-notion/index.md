@@ -1,5 +1,5 @@
 +++
-date = '2026-12-04'
+date = '2026-12-04T20:00:00+08:00'
 draft = false
 title = 'AI 省時小工具（7） - 用手機讓 Claude、ChatGPT、Gemini 透過 Notion 玩成語接龍'
 description = '只用手機和三個免費版 AI，讓 Claude 當主控，透過 Notion 和 Gmail 把棒子交給 ChatGPT、Gemini，三個 AI 輪流接完一串成語接龍。'
