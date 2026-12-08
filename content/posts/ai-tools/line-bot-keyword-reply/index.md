@@ -220,8 +220,7 @@ Contains 會分大小寫，設「menu」的話，客人打「Menu」不會符合
 
 ## 完成的樣子
 
-![line-bot-keyword-reply-demo.gif](line-bot-keyword-reply-demo.gif "做好之後，官方帳號依關鍵字回覆的樣子")
-<!-- GIF：手機打開官方帳號聊天室 → 傳「你好」→ 官方帳號回覆提示選單 → 傳「請問營業時間」→ 回覆營業時間 → 傳「地址在哪」→ 回覆地址。檔案請控制在 1MB 以內 -->
+![line-bot-keyword-reply-demo.gif](https://pub-10500ef9b1ea48569fa85537d28ad095.r2.dev/line-bot-keyword-reply-demo.gif "做好之後，官方帳號依關鍵字回覆的樣子")
 
 ---
 
