@@ -171,7 +171,6 @@ LINE 官方帳號的後台本身就有「自動回應訊息」，可以設定關
 完成後，整個情境會長這樣：
 
 ![make-router-scenario-overview.png](make-router-scenario-overview.png "完成後的 Make 情境")
-<!-- 截圖：Make 情境全貌：Watch Events → Router → 四條路線：營業時間、地址、價格各接一個 Send a Reply Message；其他訊息（備用路線，標有 fallback）接原本的 Send a Reply Message -->
 
 {{< alert >}}
 關鍵字之間不要互相包含，例如不要同時設「價格」和「價格表」。客人的訊息同時符合兩條路線時，兩條都會執行，但每則訊息只能回覆一次，第二條會失敗。
