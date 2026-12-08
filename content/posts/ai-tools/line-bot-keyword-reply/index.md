@@ -120,12 +120,14 @@ LINE 官方帳號的後台本身就有「自動回應訊息」，可以設定關
 
 ## 步驟三：新增第一個關鍵字路線
 
-1. 在 Router 上按右鍵，選 **Add a route**，Router 會多拉出一條新的路線
+1. 把滑鼠移到 Router 上，中間會出現一個 ＋，點下去就會多拉出一條新路線，末端是一個灰色的空白方塊
 
-![make-router-add-route.png](make-router-add-route.png "在 Router 上按右鍵新增路線")
-<!-- 截圖：在 Router 方塊上按右鍵，選單裡標出 Add a route（選項名稱請對照實際畫面調整） -->
+![make-router-add-route.png](make-router-add-route.png "點 Router 中間的 ＋，多出一條新路線")
 
-2. 點新路線末端的空白方塊，搜尋或點選 **LINE**，選 **Send a Reply Message**
+2. 點空白方塊，在清單裡點選 **LINE**，再選 **Send a Reply Message**
+
+![make-router-new-reply-module.png](make-router-new-reply-module.png "選 Send a Reply Message")
+
 3. **Connection** 會自動帶入上一篇建立的連線，不用改
 4. 點 **Reply Token** 的輸入框，在跳出的清單展開 **Events[]**，點 **Reply Token**
 5. 在 **Messages** 點 **Add item**，**Type** 維持 **Text**，**Text** 欄位貼上營業時間的回覆：
