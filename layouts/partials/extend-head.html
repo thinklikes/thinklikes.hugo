@@ -1,9 +1,5 @@
 {{/* 文章圖片燈箱：點圖在同一頁全螢幕顯示；再點圖片切換原尺寸（可左右滑動），點背景或 × 關閉 */}}
 <style>
-  /* 滿版圖片（shortcode full-bleed） */
-  html, body { overflow-x: clip; }
-  .prose figure.full-bleed { width: 100vw; max-width: 100vw; position: relative; left: 50%; margin-left: -50vw; }
-  .prose figure.full-bleed img { width: 100%; height: auto; max-width: none; border-radius: 0; margin: 0; }
   a.img-zoom { cursor: zoom-in; }
   .img-lightbox { position: fixed; inset: 0; z-index: 9999; background: rgba(0,0,0,.92);
     overflow: auto; display: flex; align-items: center; justify-content: center;

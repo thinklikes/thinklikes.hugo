@@ -7,7 +7,7 @@ tags = ['LINE 官方帳號', 'LINE Bot', 'Make']
 topics = ['AI 省時小工具']
 +++
 
-{{< full-bleed src="two-roads-unsplash.jpg" alt="樹林裡一條路分成兩條" caption="Photo by [Jens Lelie](https://unsplash.com/@madebyjens) on [Unsplash](https://unsplash.com/photos/two-roads-between-trees-u0vgcIOQG08)" >}}
+![樹林裡一條路分成兩條](two-roads-unsplash.jpg "Photo by [Jens Lelie](https://unsplash.com/@madebyjens) on [Unsplash](https://unsplash.com/photos/two-roads-between-trees-u0vgcIOQG08)")
 
 ## 前言
 
