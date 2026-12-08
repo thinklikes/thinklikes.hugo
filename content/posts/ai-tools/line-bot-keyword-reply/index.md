@@ -136,6 +136,8 @@ LINE 官方帳號的後台本身就有「自動回應訊息」，可以設定關
 營業時間：週二到週日 11:00–20:00，週一公休。
 ```
 
+![make-router-keyword-reply.png](make-router-keyword-reply.png "填好 Reply Token 和營業時間的回覆")
+
 6. 點 **Save**
 7. 點 Router 和這個新方塊之間的連接線，設定篩選條件：
    - **Label**：營業時間
