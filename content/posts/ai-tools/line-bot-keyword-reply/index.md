@@ -229,7 +229,8 @@ Contains 會分大小寫，設「menu」的話，客人打「Menu」不會符合
 - [Router｜Make Help Center](https://help.make.com/router)
 - [How features use credits｜Make Help Center](https://help.make.com/how-features-use-credits)
 - [LINE｜Make Apps Documentation](https://apps.make.com/line)
-- [応答メッセージ｜LINE公式アカウント マニュアル](https://www.lycbiz.com/jp/manual/OfficialAccountManager/Auto-response-messages)
+- [自動回應｜LINE官方帳號 支援中心](https://help2.line.me/official_account_tw/web/categoryId/200000669/3/pc?lang=zh-Hant)
+- [応答メッセージ｜LINE公式アカウント マニュアル](https://www.lycbiz.com/jp/manual/OfficialAccountManager/Auto-response-messages)（日文，「關鍵字要完全一致」出自這份官方說明）
 
 ---
 
