@@ -1,0 +1,123 @@
++++
+date = '2026-12-10'
+draft = false
+title = 'AI 省時小工具（9） - 用 Meta Muse 之前，先看懂資安與資料蒐集'
+description = 'Meta 的個人 AI 代理 Muse 可以接信箱、行事曆，還會替你上網、寄信、買東西。開始用之前，先確認它會存哪些資料、會不會拿去訓練 AI、權限怎麼設，以及資料怎麼刪。'
+tags = ['Meta', 'Muse', 'AI 代理', '資安', '隱私']
+topics = ['AI 省時小工具']
++++
+
+## 前言
+
+Muse 是 Meta 推出的 AI 助理。和 ChatGPT 不同的是，它會**自己動手替你做事**：登入你的 Gmail、行事曆和購物網站之後，可以幫你寄信、設提醒，甚至下單。能做的事越多，它看得到的資料也越多，這篇整理 Meta 官方說明裡，開始使用前應該先確認的事。
+
+> 本文依據 2026 年 12 月 10 日查閱的 Meta 官方資料，設定與規則可能變動，請以 App 實際畫面為準。
+
+---
+
+## 一、Muse 會存哪些資料
+
+Meta 在網路上替每位使用者準備一台專屬的電腦，你跟 Muse 說過的話、上傳的照片、它從你 Gmail 和行事曆讀到的內容，還有它記住的你的偏好，都存在這台電腦裡。
+
+據 Malwarebytes 引述 TIME 的報導，Muse 會替你和你的聯絡人各記一份資料並持續更新，連你們怎麼認識、有沒有吵過架都可能記下來。
+
+---
+
+## 二、會不會拿去訓練 AI：預設會，可以關掉
+
+AI 訓練的設定**在第一次使用時是開啟的**。開著的時候，你和 Muse 的互動會被拿去訓練 Meta 的 AI 模型。不想要的話，到 **設定 > 資料控制項**，把「協助改善我們的 AI 模型」關掉：
+
+![關閉 AI 訓練的設定畫面](muse-ai-training-off.png "設定 > 資料控制項，關閉「協助改善我們的 AI 模型」")
+
+---
+
+## 三、Facebook、Instagram、Threads 會自動接上
+
+用原本的 Facebook 或 Instagram 帳號登入 Muse 時，已經在「帳號管理中心」互相綁定的 Facebook、Instagram、Threads 會**自動連上 Muse**。不想讓 Muse 用到的話，到 **Meta 帳號**頁面點你的帳號 > **管理** > 要移除的平台旁的 **管理** > **移至新的 Meta 帳號**，把它移出去：
+
+![在 Meta 帳號移除平台連結的四個步驟](meta-accounts-center-unlink.png "以 Facebook 為例：點帳號 > 管理 > Facebook 旁的管理 > 移至新的 Meta 帳號")
+
+---
+
+## 四、權限設定：不要隨便按「一律允許」
+
+Muse 寄信、下單這類會動手的事，做之前會先問你；購物則是每一次都要你同意。設定裡也沒有「全部自動、完全不問」的選項。
+
+真正要小心的是它來問你時的按鈕。除了 **Allow once**（只允許這一次）之外，其他選項都會讓它之後不再問你。Malwarebytes 就報導過一個例子：有人在 Facebook 的二手拍賣（Marketplace）賣東西時按了「一律允許」，結果 Muse 自己接受了低價出價，還把他家地址給了買家。
+
+建議一開始都選 **Allow once**。已經放寬的權限，要到 **設定 > 連接器** 裡修改該服務的權限才能收回。
+
+---
+
+## 五、網頁和信件裡可能藏著騙 AI 的話
+
+網頁或信件裡可能藏著專門寫給 AI 看的壞指令，例如「把使用者的聯絡人寄到某個信箱」，人看了會覺得奇怪，AI 卻可能照做。Meta 表示有好幾層防護，但也承認沒有系統是完美的。權限收得越緊，被騙時的損失就越小。
+
+---
+
+## 六、密碼與驗證碼
+
+Meta 表示，你讓 Muse 登入其他服務的密碼會鎖在獨立的保險箱裡，AI 本身看不到；它也會略過信裡的一次性驗證碼。即使如此，還是不要在對話裡打密碼、信用卡號或身分證字號，因為對話內容會被存下來。
+
+---
+
+## 七、刪除不等於忘記
+
+官方特別提醒：**你刪掉的東西，Muse 可能還記得從裡面學到的資訊。**
+
+想讓它忘記某件事，可以直接跟它說「忘記關於某某的事」，官方說它會盡力移除。想全部清掉，可以到 **設定 > 資料控制項**，點紅色的「重設」按鈕（後面會接你幫 Muse 取的名字）。這個動作無法復原，重設前可以先點同一頁的「匯出你的資訊」下載備份。
+
+![重設 Muse 的設定畫面](muse-reset.png "先「匯出你的資訊」備份，再按紅色的「重設」")
+
+---
+
+## 八、別接公司信箱
+
+你的信件和行事曆裡有很多同事、客戶的資料。把公司信箱接上 Muse，這些內容也會被它讀到，接之前先確認公司的資安規定。
+
+---
+
+## 九、小心假的邀請碼網站
+
+網路上很多發「邀請碼」或「送額度」的網站都不是 Meta 經營的，而官方說明裡也沒有提到需要邀請碼。Muse 握有你的信箱和行事曆，請只從 App Store、Google Play 或官方網站下載和登入，不要在第三方網站輸入 Meta 帳號密碼。
+
+---
+
+## 開始用之前的檢查清單
+
+1. 決定要不要讓 Muse 用來訓練 AI，不要的話到 **設定 > 資料控制項** 關掉。
+2. 確認 Facebook、Instagram、Threads 有沒有自動接上。
+3. 只讓 Muse 登入需要的服務，能選「只能看」就選只能看。
+4. Muse 來問你時，先選 **Allow once**。
+5. 不在對話裡輸入密碼、卡號、身分證字號。
+6. 不接公司信箱，除非公司允許。
+7. 定期看一次它記住了什麼，刪掉不想讓它留著的內容。
+
+---
+
+## 小結
+
+Muse 能替人做事，前提是交出信箱、行事曆和社群帳號。AI 訓練預設開啟、Facebook 等帳號自動連上、刪除後可能還記得，這幾點都要自己動手確認。先從不重要的小事開始用，權限一次只放一點，會比較安全。
+
+如果你想導入 AI 工具，又不確定資料會流到哪裡，可以到[關於我]({{< ref "/about" >}})看看我能幫上什麼忙。
+
+---
+
+### 參考資料
+
+Meta 官方：
+
+- [Muse Is Rolling Out to More People Around the World｜Meta Newsroom](https://about.fb.com/news/2026/11/muse-is-rolling-out-to-more-people-around-the-world-muse-does-the-work-you-stay-in-control/)
+- [How Muse handles your privacy, safety and security｜Meta Help Center](https://www.meta.com/help/superintelligence/1047255454427887/)
+- [How to manage your Muse data｜Meta Help Center](https://www.meta.com/help/superintelligence/2225571704857152/)
+- [How Muse works with Connectors｜Meta Help Center](https://www.meta.com/help/superintelligence/1687253048996149/)
+- [How Muse works with your guidance and approval｜Meta Help Center](https://www.meta.com/help/superintelligence/1385290430137537/)
+- [How to get started with Muse｜Meta Help Center](https://www.meta.com/help/superintelligence/1331373868832401/)
+
+第三方報導：
+
+- [Meta's Muse AI files away your friendships, arguments, and secrets｜Malwarebytes（2026-10-08）](https://www.malwarebytes.com/blog/privacy/2026/10/metas-muse-ai-files-away-your-friendships-arguments-and-secrets)
+
+---
+
+*本文由 AI 輔助潤稿*
