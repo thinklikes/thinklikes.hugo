@@ -124,7 +124,14 @@ def icon_route(d, cx, cy, c):
         d.rounded_rectangle([x1, cy + dy - 24, x1 + 48, cy + dy + 24], 12, fill=c)
 
 
-ICONS = {"lock": icon_lock, "sticker": icon_sticker, "web": icon_web, "menu": icon_menu, "chat": icon_chat, "shop": icon_shop, "book": icon_book, "relay": icon_relay, "route": icon_route}
+def icon_shield(d, cx, cy, c):
+    """盾牌加勾勾：代表資安與隱私檢查。"""
+    d.polygon([(cx, cy - 110), (cx + 95, cy - 75), (cx + 90, cy + 10), (cx + 55, cy + 70),
+               (cx, cy + 110), (cx - 55, cy + 70), (cx - 90, cy + 10), (cx - 95, cy - 75)], fill=c)
+    d.line([(cx - 42, cy + 2), (cx - 10, cy + 36), (cx + 48, cy - 30)], fill="white", width=22, joint="curve")
+
+
+ICONS = {"lock": icon_lock, "sticker": icon_sticker, "web": icon_web, "menu": icon_menu, "chat": icon_chat, "shop": icon_shop, "book": icon_book, "relay": icon_relay, "route": icon_route, "shield": icon_shield}
 
 
 def main():
