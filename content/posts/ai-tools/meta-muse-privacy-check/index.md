@@ -7,10 +7,6 @@ tags = ['Meta', 'Muse', 'AI 代理', '資安', '隱私']
 topics = ['AI 省時小工具']
 +++
 
-<!-- 【作者上傳】demo GIF 放 R2 後，把下面這行的註解拿掉，檔名照實際上傳的改：
-![meta-muse-demo.gif](https://pub-10500ef9b1ea48569fa85537d28ad095.r2.dev/meta-muse-demo.gif)
--->
-
 ## 前言
 
 Muse 是 Meta 推出的 AI 助理。和 ChatGPT 不同的是，它會**自己動手替你做事**：登入你的 Gmail、行事曆和購物網站之後，可以幫你寄信、設提醒，甚至下單。能做的事越多，它看得到的資料也越多，這篇整理 Meta 官方說明裡，開始使用前應該先確認的事。
