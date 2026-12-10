@@ -37,10 +37,9 @@ AI 訓練的設定**在第一次使用時是開啟的**。開著的時候，你�
 
 ## 三、Facebook、Instagram、Threads 會自動接上
 
-用原本的 Facebook 或 Instagram 帳號登入 Muse 時，已經在「帳號管理中心」互相綁定的 Facebook、Instagram、Threads 會**自動連上 Muse**。不想讓 Muse 用到的話，照下圖移除連結：
+用原本的 Facebook 或 Instagram 帳號登入 Muse 時，已經在「帳號管理中心」互相綁定的 Facebook、Instagram、Threads 會**自動連上 Muse**。不想讓 Muse 用到的話，到 **Meta 帳號**頁面點你的帳號 > **管理** > 要移除的平台旁的 **管理** > **移至新的 Meta 帳號**，把它移出去：
 
-<!-- 【作者截圖】Facebook「設定和隱私 > 帳號管理中心」移除帳號連結的畫面。檔名固定 meta-accounts-center-unlink.png，放在本資料夾 -->
-![在帳號管理中心移除帳號連結](meta-accounts-center-unlink.png "帳號管理中心，移除不想讓 Muse 用到的帳號")
+![在 Meta 帳號移除平台連結的四個步驟](meta-accounts-center-unlink.png "以 Facebook 為例：點帳號 > 管理 > Facebook 旁的管理 > 移至新的 Meta 帳號")
 
 ---
 
