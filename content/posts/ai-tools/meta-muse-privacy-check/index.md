@@ -163,21 +163,7 @@ Meta 說 Muse 有多層防護，包括模型訓練、自動偵測，以及獨立
 
 ---
 
-## 十一、連 Meta 都看不到的「機密虛擬機器」
-
-Muse 另外提供 **Confidential VM（機密虛擬機器）**，跑在特殊硬體上，連 Meta 都看不到你的對話、記憶、檔案和 Muse 替你做的事，因此也不會用來訓練 AI。從官方說明提到的「訂閱未付款會自動切回」來看，這是付費功能。
-
-使用前要知道：
-
-- Meta 仍看得到用量、錯誤紀錄等系統資訊，以及 Muse 連到哪些服務、傳了多少資料（看不到內容）。
-- 和 Facebook、Instagram 等 Meta 產品交換的資料，Meta 看得到。
-- 有些連接器必須經過 Meta 才能運作，會標示為「非機密」。
-- 語音模式、圖片與影片生成、打電話、Meta 眼鏡整合等功能目前還不能用。
-- 訂閱沒有續費時會自動切回一般虛擬機器，機密虛擬機器裡的資料保留 30 天，之後自動刪除。
-
----
-
-## 十二、小心假的邀請碼網站
+## 十一、小心假的邀請碼網站
 
 搜尋 Muse 時，會看到很多網站在發「邀請碼」或「送額度」。Meta 官方說明中心的入門文章裡，只寫了用 Meta 帳號登入、免費版有用量上限、超過可以升級付費，沒有提到要用邀請碼。
 
@@ -218,7 +204,6 @@ Meta 官方：
 - [How to manage your Muse data｜Meta Help Center](https://www.meta.com/help/superintelligence/2225571704857152/)
 - [How Muse works with Connectors｜Meta Help Center](https://www.meta.com/help/superintelligence/1687253048996149/)
 - [How Muse works with your guidance and approval｜Meta Help Center](https://www.meta.com/help/superintelligence/1385290430137537/)
-- [Learn more about Confidential Virtual Machine for Muse｜Meta Help Center](https://www.meta.com/help/superintelligence/947796291517569/)
 - [How to get started with Muse｜Meta Help Center](https://www.meta.com/help/superintelligence/1331373868832401/)
 
 第三方報導：
