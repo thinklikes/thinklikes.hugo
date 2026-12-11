@@ -18,6 +18,13 @@ name = "中年碼農"
 image = "img/avatar.png"
 headline = "寫程式寫到中年,還在冒險"
 #bio = "A little bit about you"
+# 首頁個人資料與每篇文章作者區塊的聯絡圖示（Congo author-links）
+links = [
+  { email = "mailto:thinklikes@gmail.com" },
+  { line = "https://line.me/R/ti/p/@tvt9285t" },
+  { github = "https://github.com/thinklikes" },
+  { link = "https://thinklikes.github.io/" },
+]
 # links = [
 #   { email = "mailto:hello@your_domain.com" },
 #   { link = "https://link-to-some-website.com/" },
