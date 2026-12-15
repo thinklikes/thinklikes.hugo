@@ -131,7 +131,17 @@ def icon_shield(d, cx, cy, c):
     d.line([(cx - 42, cy + 2), (cx - 10, cy + 36), (cx + 48, cy - 30)], fill="white", width=22, joint="curve")
 
 
-ICONS = {"lock": icon_lock, "sticker": icon_sticker, "web": icon_web, "menu": icon_menu, "chat": icon_chat, "shop": icon_shop, "book": icon_book, "relay": icon_relay, "route": icon_route, "shield": icon_shield}
+def icon_news(d, cx, cy, c):
+    """報紙：代表每日新聞推播。"""
+    d.rounded_rectangle([cx - 100, cy - 90, cx + 100, cy + 90], radius=18, fill=c)
+    d.rectangle([cx - 72, cy - 62, cx - 6, cy - 6], fill="white")
+    for y in (cy - 58, cy - 34, cy - 10):
+        d.line([(cx + 14, y), (cx + 72, y)], fill="white", width=12)
+    for y in (cy + 20, cy + 44, cy + 66):
+        d.line([(cx - 72, y), (cx + 72, y)], fill="white", width=12)
+
+
+ICONS = {"news": icon_news, "lock": icon_lock, "sticker": icon_sticker, "web": icon_web, "menu": icon_menu, "chat": icon_chat, "shop": icon_shop, "book": icon_book, "relay": icon_relay, "route": icon_route, "shield": icon_shield}
 
 
 def main():
