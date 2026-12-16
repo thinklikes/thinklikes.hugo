@@ -1,4 +1,4 @@
-"""「AI 省時小工具」系列封面產生器（白底極簡、固定版型，每篇只換標題、主色、圖示）。
+"""系列封面產生器（白底極簡、固定版型，每篇只換標題、主色、圖示；預設「AI 省時小工具」，用 --series 換系列標籤）。
 
 用法：
   python3 scripts/make_cover.py --num 2 --title "註冊 GitHub" --title "開啟兩步驟驗證" \
@@ -146,6 +146,7 @@ ICONS = {"news": icon_news, "lock": icon_lock, "sticker": icon_sticker, "web": i
 
 def main():
     p = argparse.ArgumentParser()
+    p.add_argument("--series", default=SERIES, help="系列標籤，預設「AI 省時小工具」")
     p.add_argument("--num", required=True)
     p.add_argument("--title", action="append", required=True, help="標題，一行一個，最多兩行")
     p.add_argument("--color", required=True, help="主色 hex，例如 1f883d")
@@ -168,7 +169,7 @@ def main():
         d.rectangle([0, 0, 16, H], fill=c)
 
     # 系列標籤
-    label = f"{SERIES}（{a.num}）"
+    label = f"{a.series}（{a.num}）"
     lf = f(30)
     lw = d.textlength(label, font=lf)
     d.rounded_rectangle([80, 90, 80 + lw + 44, 90 + 56], 28, fill=tint(c, 0.12))
