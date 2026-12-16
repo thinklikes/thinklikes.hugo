@@ -31,7 +31,10 @@ topics = ['Muse 教學']
 
 ## 步驟一：下載 App 並登入
 
-1. 在 App Store 或 Google Play 搜尋 **Muse**，確認開發者是 **Meta**，再下載安裝
+1. 在 App Store 或 Google Play 搜尋 **Muse**，找到名稱是 **Muse from Meta**、開發者是 **Meta Platforms, Inc.** 的 App，再下載安裝。App Store 上的年齡分級是 18 歲以上
+
+![muse-app-store.png](muse-app-store.png "App Store 上的 Muse from Meta，開發者是 Meta Platforms, Inc.")
+
 2. 打開 App，選擇用 Facebook、Instagram 帳號登入，或用 Email 建立新的 Meta 帳號
 3. 新建帳號時，依畫面指示完成身分與年齡驗證
 
@@ -60,7 +63,7 @@ Meta 說明中心提到，Muse 目前還在有限測試階段，不是每個地�
 
 ## 步驟三：認識五個分頁
 
-Muse 打開後預設在聊天畫面，從選單可以切換到其他分頁：
+Muse 打開後預設在聊天畫面，也可以切換到其他分頁：
 
 | 分頁 | 放什麼 |
 | --- | --- |
