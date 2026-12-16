@@ -1,10 +1,11 @@
 +++
 date = '2026-12-10'
 draft = false
-title = 'AI 省時小工具（9） - 用 Meta Muse 之前，先看懂資安與資料蒐集'
+title = 'Muse 教學（1） - 用 Meta Muse 之前，先看懂資安與資料蒐集'
 description = 'Meta 的個人 AI 代理 Muse 可以接信箱、行事曆，還會替你上網、寄信、買東西。開始用之前，先確認它會存哪些資料、會不會拿去訓練 AI、權限怎麼設，以及資料怎麼刪。'
 tags = ['Meta', 'Muse', 'AI 代理', '資安', '隱私']
-topics = ['AI 省時小工具']
+topics = ['Muse 教學']
+aliases = ['/posts/ai-tools/meta-muse-privacy-check/']
 +++
 
 ## 前言

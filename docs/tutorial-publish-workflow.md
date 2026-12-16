@@ -56,7 +56,7 @@
 用 `scripts/make_cover.py` 產生 `feature.png`（1200×630）：
 
 ```bash
-python3 scripts/make_cover.py --num <系列編號> \
+python3 scripts/make_cover.py [--series "Muse 教學"] --num <系列編號> \
   --title "<標題第一行>" --title "<標題第二行>" \
   --color 57606a --icon-color <工具品牌色> --icon <lock|sticker|web|shop|book> \
   --out content/posts/<系列資料夾>/<slug>/feature.png
@@ -68,6 +68,7 @@ python3 scripts/make_cover.py --num <系列編號> \
 - 字型用 repo 內的思源黑體 Bold（`scripts/fonts/NotoSansTC-Bold.otf`）。
 - 標題拆成兩行，每行要短，縮成小圖也看得清楚。
 - 新題材需要新圖示時，加在腳本的 `ICONS`。
+- 預設系列標籤是「AI 省時小工具」；Muse 教學系列（`content/posts/muse/`）加 `--series "Muse 教學"`。
 - 左下角頭像固定用網站目前的 icon（一個人使用電腦，`assets/img/avatar.png`，腳本讀的是同一張的副本 `scripts/cover-avatar.png`），與 favicon、首頁作者頭像一致。不要用戴耳機的卡通頭像；之後若換站台 icon，兩個檔案要一起換。
 
 ## 6. 定稿與合併
