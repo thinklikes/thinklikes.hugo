@@ -53,13 +53,10 @@ Meta 說明中心提到，Muse 目前還在有限測試階段，不是每個地�
 進到聊天畫面後，Muse 會先打招呼，問你想怎麼稱呼它。
 
 ![muse-name-meme.png](muse-name-meme.png)
-<!-- 梗圖：作者在 PR 留言提供，待放入 -->
-
-![muse-name.png](muse-name.png "點選項或自己輸入都可以，之後隨時可以改")
 
 取好名字後，Muse 會說明它有自己的電腦，你不在時也能做事，經過你同意後可以管理 Gmail、行事曆這類 App，並附上 **Gmail** 和 **Google 日曆** 的連結卡片。
 
-![muse-suggest-connect.png](muse-suggest-connect.png "取好名字後，Muse 建議連結 Gmail 和 Google 日曆")
+![muse-name-connect.png](muse-name-connect.png "左：點選項或自己輸入都可以，之後隨時可以改；右：取好名字後，Muse 建議連結 Gmail 和 Google 日曆")
 
 這一步不用急著連結，可以直接在對話框交代別的事。等確定要讓它處理信件或行程，再點卡片連結，或之後到 **設定 > 連接器** 一個一個加。
 
