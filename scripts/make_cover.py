@@ -151,7 +151,17 @@ def icon_phone(d, cx, cy, c):
                (cx, cy - 5 + s), (cx - 9, cy + 4), (cx - s, cy - 5), (cx - 9, cy - 14)], fill=c)
 
 
-ICONS = {"phone": icon_phone, "news": icon_news, "lock": icon_lock, "sticker": icon_sticker, "web": icon_web, "menu": icon_menu, "chat": icon_chat, "shop": icon_shop, "book": icon_book, "relay": icon_relay, "route": icon_route, "shield": icon_shield}
+def icon_memory(d, cx, cy, c):
+    """記事本加橡皮擦：代表查看與刪除記憶。"""
+    d.rounded_rectangle([cx - 90, cy - 105, cx + 60, cy + 95], radius=16, fill=c)
+    for y in (cy - 60, cy - 25, cy + 10):
+        d.line([(cx - 60, y), (cx + 30, y)], fill="white", width=12)
+    d.line([(cx - 60, cy + 45), (cx - 5, cy + 45)], fill="white", width=12)
+    d.polygon([(cx + 30, cy + 40), (cx + 75, cy - 5), (cx + 115, cy + 35), (cx + 70, cy + 80)], fill="white")
+    d.polygon([(cx + 45, cy + 40), (cx + 75, cy + 10), (cx + 100, cy + 35), (cx + 70, cy + 65)], fill=c)
+
+
+ICONS = {"memory": icon_memory, "phone": icon_phone, "news": icon_news, "lock": icon_lock, "sticker": icon_sticker, "web": icon_web, "menu": icon_menu, "chat": icon_chat, "shop": icon_shop, "book": icon_book, "relay": icon_relay, "route": icon_route, "shield": icon_shield}
 
 
 def main():
