@@ -26,7 +26,7 @@ flowchart LR
 
 ## 動手前
 
-1. **Muse 帳號**：建議先看過[用 Meta Muse 之前，先看懂資安與資料蒐集](/posts/muse/meta-muse-privacy-check/)，把 AI 訓練、權限這些設定確認好。
+1. **Muse 帳號**：還沒用過 Muse 的話，可以先看[Muse 新手上路](/posts/muse/muse-getting-started/)。也建議先看過[用 Meta Muse 之前，先看懂資安與資料蒐集](/posts/muse/meta-muse-privacy-check/)，把 AI 訓練、權限這些設定確認好。
 2. **個人的 Google 帳號**：Gmail 和 Google 日曆用同一個帳號。公司或學校的信箱裡有同事、客戶的資料，接之前先確認公司的資安規定，這篇用個人帳號示範。
 3. **手機**：這篇全程用手機的 Muse App 操作。
 
