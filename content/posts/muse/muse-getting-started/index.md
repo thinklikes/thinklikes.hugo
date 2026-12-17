@@ -1,8 +1,8 @@
 +++
 date = '2026-12-16'
 draft = false
-title = 'Muse 教學（3） - Muse 第一次上手：登入、五個分頁與免費額度'
-description = '第一次打開 Meta 的 AI 助理 Muse，從下載、登入建立帳號、替助理取名字，到看懂五個分頁各放什麼、交代第一件小事，以及免費版每週額度和付費方案的差別。'
+title = 'Muse 教學（3） - Muse 新手上路：登入並認識主要功能'
+description = '第一次打開 Meta 的 AI 助理 Muse，從下載、登入建立帳號、替助理取名字，到認識 Muse 的主要功能、交代第一件小事，以及免費版每週額度和付費方案的差別。'
 tags = ['Meta', 'Muse', 'AI 代理', '入門']
 topics = ['Muse 教學']
 +++
