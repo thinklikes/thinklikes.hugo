@@ -9,7 +9,7 @@ topics = ['Muse 教學']
 
 ## 前言
 
-看到 Muse 開放台灣使用的消息，你是不是還在猶豫呢？別擔心，這篇文章手把手帶你玩遍 Muse 的大小功能。
+前一陣子社群用 Muse 做出各種作品，令人眼花撩亂。看到 Muse 開放台灣使用的消息，你是不是還在猶豫呢？別擔心，這系列文章手把手帶你玩遍 Muse 的大小功能。
 
 ![muse-taiwan-meme.png](muse-taiwan-meme.png "Muse 台灣開放使用，有哪個小夥伴還沒開始用的啊？")
 
@@ -19,7 +19,7 @@ topics = ['Muse 教學']
 
 ## 動手前
 
-1. **先看過注意事項**：Muse 會讀你的資料、也會替你動手做事，建議先看[用 Meta Muse 之前，先看懂資安與資料蒐集](/posts/muse/meta-muse-privacy-check/)，知道哪些設定要先確認。
+1. **先看過注意事項**：Muse 會幫你做事，但由於自動化下也發生一些慘烈的案件，建議先閱讀[用 Meta Muse 之前，先看懂資安與資料蒐集](/posts/muse/meta-muse-privacy-check/)。
 2. **手機號碼或 Email**：登入畫面只要輸入手機號碼或 Email，第一次使用會順便建立一個 Meta 帳號。
 3. **手機**：iPhone 到 App Store、Android 到 Google Play 下載。用電腦的話，也可以直接在瀏覽器開 [muse.ai](https://muse.ai)。這篇以手機操作為主。
 
@@ -50,9 +50,12 @@ Meta 說明中心提到，Muse 目前還在有限測試階段，不是每個地�
 
 ## 步驟三：替助理取名字
 
-進到聊天畫面後，Muse 會先打招呼，問你想怎麼稱呼它，並給幾個名字選項。點選項或自己輸入都可以，之後隨時可以改。
+進到聊天畫面後，Muse 會先打招呼，問你想怎麼稱呼它。
 
-![muse-name.png](muse-name.png "Muse 問你想怎麼稱呼它，下方是五個分頁")
+![muse-name-meme.png](muse-name-meme.png)
+<!-- 梗圖：作者在 PR 留言提供，待放入 -->
+
+![muse-name.png](muse-name.png "點選項或自己輸入都可以，之後隨時可以改")
 
 取好名字後，Muse 會說明它有自己的電腦，你不在時也能做事，經過你同意後可以管理 Gmail、行事曆這類 App，並附上 **Gmail** 和 **Google 日曆** 的連結卡片。
 
