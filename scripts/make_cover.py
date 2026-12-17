@@ -141,6 +141,16 @@ def icon_news(d, cx, cy, c):
         d.line([(cx - 72, y), (cx + 72, y)], fill="white", width=12)
 
 
+def icon_phone(d, cx, cy, c):
+    """手機加星光：代表第一次上手一個 App。"""
+    d.rounded_rectangle([cx - 62, cy - 110, cx + 62, cy + 110], 24, fill=c)
+    d.rounded_rectangle([cx - 46, cy - 82, cx + 46, cy + 72], 8, fill="white")
+    d.ellipse([cx - 9, cy + 82, cx + 9, cy + 100], fill="white")
+    s = 34
+    d.polygon([(cx, cy - 5 - s), (cx + 9, cy - 14), (cx + s, cy - 5), (cx + 9, cy + 4),
+               (cx, cy - 5 + s), (cx - 9, cy + 4), (cx - s, cy - 5), (cx - 9, cy - 14)], fill=c)
+
+
 def icon_memory(d, cx, cy, c):
     """記事本加橡皮擦：代表查看與刪除記憶。"""
     d.rounded_rectangle([cx - 90, cy - 105, cx + 60, cy + 95], radius=16, fill=c)
@@ -151,7 +161,7 @@ def icon_memory(d, cx, cy, c):
     d.polygon([(cx + 45, cy + 40), (cx + 75, cy + 10), (cx + 100, cy + 35), (cx + 70, cy + 65)], fill=c)
 
 
-ICONS = {"memory": icon_memory, "news": icon_news, "lock": icon_lock, "sticker": icon_sticker, "web": icon_web, "menu": icon_menu, "chat": icon_chat, "shop": icon_shop, "book": icon_book, "relay": icon_relay, "route": icon_route, "shield": icon_shield}
+ICONS = {"memory": icon_memory, "phone": icon_phone, "news": icon_news, "lock": icon_lock, "sticker": icon_sticker, "web": icon_web, "menu": icon_menu, "chat": icon_chat, "shop": icon_shop, "book": icon_book, "relay": icon_relay, "route": icon_route, "shield": icon_shield}
 
 
 def main():
