@@ -9,6 +9,11 @@ topics = ['Muse 教學']
 
 ## 前言
 
+傳一句話給 Muse，朋友寄來的讀書會邀約就出現在 Google 日曆裡，日期、時間、地點都填好了。
+
+![gmail-to-calendar-result.png](gmail-to-calendar-result.png "左邊是 Gmail 收到的邀約信，右邊是 Muse 建好的日曆活動")
+<!-- 拼圖：左邊 gmail-invite-email.png（Gmail 裡「週六讀書會」那封信），右邊 google-calendar-event-created.png（日曆活動詳細資料），中間加箭頭。作者提供兩張截圖後由 Claude 拼圖（寄件人 Email 請打馬賽克） -->
+
 【作者補：為什麼想讓 Muse 讀信和排行程，例如自己的信件或約會常常漏掉】
 
 讀 Gmail、看 Google 日曆這兩件事，Gemini 本來就做得到。這篇要做的是後半段：請 Muse 讀完一封邀約信之後，直接在 Google 日曆建一個活動，而且建之前會先問過你。
