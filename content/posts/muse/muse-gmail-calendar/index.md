@@ -1,7 +1,7 @@
 +++
 date = '2026-12-16'
 draft = false
-title = 'Muse 教學（4） - 讓 Muse 讀 Gmail，把信裡的約會排進行事曆'
+title = 'Muse 教學（4） - 一句話讓 Muse 把 Gmail 裡的邀約排進 Google 日曆'
 description = '在 Muse 接上 Gmail 和 Google 日曆，請它整理今天的信件重點和行程，再從一封邀約信直接建立日曆活動。順便把寫入權限設成每次都要你同意。'
 tags = ['Muse', 'Gmail', 'Google 日曆', '連接器']
 topics = ['Muse 教學']
@@ -159,6 +159,8 @@ Meta 官方說明提到，中斷連結之後 Muse 就不會再和該服務交換
 ## 小結
 
 【作者補：用下來的心得，例如哪類信件適合交給 Muse 排行程】
+
+如果你的小店或團隊也想讓 AI 幫忙整理信件和行程，歡迎從[關於我](/about/)的聯絡方式找我聊聊。
 
 ---
 
