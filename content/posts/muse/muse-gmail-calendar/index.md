@@ -31,7 +31,7 @@ flowchart TB
 
 ---
 
-## 動手前
+## 先準備這些
 
 1. **Muse 帳號**：還沒用過 Muse 的話，可以先看[Muse 新手上路](/posts/muse/muse-getting-started/)。也建議先看過[用 Meta Muse 之前，先看懂資安與資料蒐集](/posts/muse/meta-muse-privacy-check/)，把 AI 訓練、權限這些設定確認好。
 2. **個人的 Google 帳號**：Gmail 和 Google 日曆用同一個帳號。使用公司或學校的信箱之前，應先確認公司的資安規定，這篇用全新的個人帳號示範。
@@ -41,7 +41,7 @@ flowchart TB
 
 ## 步驟一：在 Muse 接上 Gmail
 
-第一次使用 Muse、幫它取好名字之後，對話裡會出現一張 **連結你的應用程式** 卡片，列出 **Gmail** 和 **Google 日曆**，直接點卡片上的項目就能連結，後面的流程和下面一樣。當時跳過的話，也可以到設定裡接：
+這篇假設你已經註冊好 Muse，但還沒連結 Gmail，直接到連接器裡接：
 
 1. 打開 Muse 的 **設定 > 連接器**
 2. 在連接器清單找到 **Gmail**，點 **連結**
