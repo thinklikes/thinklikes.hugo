@@ -1,6 +1,6 @@
 +++
 date = '2026-12-16'
-draft = true
+draft = false
 title = 'Muse 教學（4） - 讓 Muse 成為你的行動秘書'
 description = '在 Muse 接上 Gmail 和 Google 日曆，請它整理今天的信件重點和行程，再從一封邀約信直接建立日曆活動。順便把寫入權限設成每次都要你同意。'
 tags = ['Muse', 'Gmail', 'Google 日曆', '連接器']
