@@ -9,7 +9,7 @@ topics = ['Muse 教學']
 
 傳一句話給 Muse，朋友寄來的讀書會邀約就出現在 Google 日曆裡，日期和時間都填好了。
 
-![gmail-to-calendar-result.png](gmail-to-calendar-result.png "左邊是 Gmail 收到的邀約信，右邊是 Muse 建好的日曆活動")
+![gmail-to-calendar-result.png](gmail-to-calendar-result.png "Gmail 收到邀約信 → Muse 回報建立好了 → Google 日曆多了這個活動")
 
 ---
 
