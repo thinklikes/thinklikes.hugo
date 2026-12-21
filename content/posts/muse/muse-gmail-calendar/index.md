@@ -7,7 +7,7 @@ tags = ['Muse', 'Gmail', 'Google 日曆', '連接器']
 topics = ['Muse 教學']
 +++
 
-傳一句話給 Muse，朋友寄來的讀書會邀約就出現在 Google 日曆裡，日期、時間、地點都填好了。
+傳一句話給 Muse，朋友寄來的讀書會邀約就出現在 Google 日曆裡，日期和時間都填好了。
 
 ![gmail-to-calendar-result.png](gmail-to-calendar-result.png "左邊是 Gmail 收到的邀約信，右邊是 Muse 建好的日曆活動")
 <!-- 拼圖：左邊 gmail-invite-email.png（Gmail 裡「週六讀書會」那封信），右邊 google-calendar-event-created.png（日曆活動詳細資料），中間加箭頭。作者提供兩張截圖後由 Claude 拼圖（寄件人 Email 請打馬賽克） -->
@@ -133,18 +133,19 @@ Meta 官方說明提到，寄信這類重要的動作，Muse 預設會先徵求�
 找出主旨是「週六讀書會」的那封信，照信裡的日期、時間、地點，在我的 Google 日曆建一個活動。活動名稱用信件主旨，說明欄寫信裡要我準備的東西。建立前先把活動內容列給我確認。
 ```
 
-1. Muse 會先讀信，把活動名稱、日期、時間、地點和說明列出來
-2. 核對日期和時間，有錯就直接跟它說要改哪裡
-3. 確認沒問題後，Muse 會跳出建立活動的詢問卡片，選 **允許一次**
+1. Muse 要先搜尋這封信，會跳出「在 Gmail 中搜尋電子郵件」的詢問卡片，選 **允許此任務**
+2. Muse 讀完信，把活動名稱、日期、時間、地點和說明列出來。核對日期和時間，有錯就直接跟它說要改哪裡
+3. 確認沒問題後，Muse 會跳出「在 Google 日曆中建立事件」的詢問卡片，再核對一次標題和開始、結束時間，按 **建立**
+
+![muse-calendar-approval.png](muse-calendar-approval.png "左邊是搜尋信件前的詢問卡片，右邊是建立活動前的詢問卡片")
+
 4. Muse 回報建立完成後，打開 Google 日曆，該日期就會多一個「週六讀書會」
 
-![muse-calendar-approval.png](muse-calendar-approval.png "Muse 建立日曆活動前的詢問卡片")
-<!-- 截圖：Muse 列出活動內容，下方跳出「允許一次」等選項的詢問卡片，標出「允許一次」 -->
-
 ![google-calendar-event-created.png](google-calendar-event-created.png "Google 日曆多了 Muse 建立的活動")
-<!-- 截圖：Google 日曆 App 裡，週六讀書會活動的詳細資料（時間、地點、說明） -->
 
-和步驟四一樣，建議先選只允許這一次的選項，不要選一律允許。
+信裡沒寫清楚的資訊，例如地點，Muse 會留空，並在詢問卡片上說明，不會自己亂填。
+
+卡片上的 **一律允許**、**一律允許建立活動** 會讓它之後不再為同樣的動作問你。和步驟四一樣，建議先選 **允許此任務** 和 **建立**，只允許這一次。
 
 ---
 
@@ -173,7 +174,7 @@ Meta 官方說明提到，中斷連結之後 Muse 就不會再和該服務交換
 
 ## 完成的樣子
 
-<!-- demo GIF：作者錄好後上傳 R2，換成 ![muse-gmail-calendar-demo.gif](https://pub-10500ef9b1ea48569fa85537d28ad095.r2.dev/muse-gmail-calendar-demo.gif "Muse 讀信後建立日曆活動")。建議畫面：傳步驟五的指令 → Muse 列出活動內容 → 按允許一次 → 切到 Google 日曆看到新活動 -->
+<!-- demo GIF：作者錄好後上傳 R2，換成 ![muse-gmail-calendar-demo.gif](https://pub-10500ef9b1ea48569fa85537d28ad095.r2.dev/muse-gmail-calendar-demo.gif "Muse 讀信後建立日曆活動")。建議畫面：傳步驟五的指令 → Muse 列出活動內容 → 按建立 → 切到 Google 日曆看到新活動 -->
 
 ---
 
