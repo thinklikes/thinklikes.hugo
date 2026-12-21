@@ -151,7 +151,20 @@ def icon_phone(d, cx, cy, c):
                (cx, cy - 5 + s), (cx - 9, cy + 4), (cx - s, cy - 5), (cx - 9, cy - 14)], fill=c)
 
 
-ICONS = {"phone": icon_phone, "news": icon_news, "lock": icon_lock, "sticker": icon_sticker, "web": icon_web, "menu": icon_menu, "chat": icon_chat, "shop": icon_shop, "book": icon_book, "relay": icon_relay, "route": icon_route, "shield": icon_shield}
+def icon_calendar(d, cx, cy, c):
+    """行事曆：上方兩個環扣、日期格，其中一格打勾，代表把信件內容排進行程。"""
+    d.rounded_rectangle([cx - 100, cy - 80, cx + 100, cy + 100], radius=20, fill=c)
+    d.rectangle([cx - 100, cy - 30, cx + 100, cy - 18], fill="white")
+    for x in (cx - 55, cx + 55):
+        d.rounded_rectangle([x - 11, cy - 108, x + 11, cy - 52], radius=11, fill=c, outline="white", width=6)
+    for i, x in enumerate((cx - 62, cx, cx + 62)):
+        for j, y in enumerate((cy + 14, cy + 66)):
+            if (i, j) != (2, 1):
+                d.rounded_rectangle([x - 18, y - 16, x + 18, y + 16], radius=5, fill="white")
+    d.line([(cx + 44, cy + 66), (cx + 58, cy + 80), (cx + 84, cy + 50)], fill="white", width=10, joint="curve")
+
+
+ICONS = {"phone": icon_phone, "news": icon_news, "lock": icon_lock, "sticker": icon_sticker, "web": icon_web, "menu": icon_menu, "chat": icon_chat, "shop": icon_shop, "book": icon_book, "relay": icon_relay, "route": icon_route, "shield": icon_shield, "calendar": icon_calendar}
 
 
 def main():
