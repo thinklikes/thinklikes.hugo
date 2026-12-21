@@ -62,8 +62,18 @@ flowchart TB
 ## 步驟二：接上 Google 日曆
 
 1. 回到 **設定 > 連接器**，在 **生產力** 區找到 **Google 日曆**，點右邊的 **連結**
-2. 選和步驟一同一個 Google 帳號，在 Google 的授權頁勾選要給 Muse 的日曆權限（這篇要建活動，讀取和新增活動都要勾），再點 **Continue**
-3. 兩個都接好之後，**已連結** 分頁會看到 Gmail 和 Google 日曆
+2. 看過 Google 日曆連接器的說明後，點 **連結**
+3. 選和步驟一同一個 Google 帳號
+4. Google 會列出兩個項目，一樣預設都沒有勾選：
+    - **See and download any calendar you can access using your Google Calendar**：只能看日曆
+    - **See, edit, share, and permanently delete all the calendars you can access using Google Calendar**：可以新增、修改、分享和刪除日曆
+
+    這篇要讓 Muse 建活動，所以第二項要勾。它的權限很大，連刪除日曆都包含在內，所以步驟三要確認 Muse 動手前會先問你。只想讓 Muse 看行程的話，勾第一項就好。
+5. 往下捲，點 **Continue**
+
+![muse-connect-google-calendar.png](muse-connect-google-calendar.png "Google 日曆連接器的連結按鈕與 Google 授權項目")
+
+兩個都接好之後，**已連結** 分頁會看到 Gmail 和 Google 日曆。
 
 ![muse-connectors-connected.png](muse-connectors-connected.png "已連結分頁裡的 Gmail 和 Google 日曆")
 <!-- 截圖：Muse 設定 > 連接器 > 已連結 分頁，同時看得到 Gmail 和 Google 日曆 -->
