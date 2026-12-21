@@ -162,13 +162,16 @@ Meta 官方說明提到，寄信這類重要的動作，Muse 預設會先徵求�
 
 ## 不想用了怎麼取消連結
 
-1. 打開 Muse 的 **設定 > 連接器 > 已連結**，點 Gmail 或 Google 日曆，選 **中斷連結**
-2. 到 Google 帳戶的 **安全性 > 你與第三方應用程式和服務的連結**，找到 Muse（Meta），移除它的存取權
+1. 回到步驟三的權限頁面，點 **設定 > 權限 > 管理權限 > 連接器 > Gmail**，拉到最下面點 **取消連結**。Google 日曆也一樣
 
-Meta 官方說明提到，中斷連結之後 Muse 就不會再和該服務交換資料，但之前讀過的內容，可能還留在 Muse 的記憶和對話紀錄裡。要清掉的話，可以請 Muse 忘記，或照[第 1 篇](/posts/muse/meta-muse-privacy-check/)的方式刪除資料。
+![muse-disconnect-gmail.png](muse-disconnect-gmail.png "Gmail 權限頁面最下方的取消連結")
+
+2. 到 Google 帳戶的 **安全性 > 你與第三方應用程式和服務的連結**，找到 Muse（Meta），移除它的存取權
 
 ![google-third-party-connections.png](google-third-party-connections.png "Google 帳戶裡的第三方連結")
 <!-- 截圖：Google 帳戶 > 安全性 > 你與第三方應用程式和服務的連結，列出 Muse／Meta 的畫面（Email 請打馬賽克） -->
+
+Meta 官方說明提到，取消連結之後 Muse 就不會再和該服務交換資料，但之前讀過的內容，可能還留在 Muse 的記憶和對話紀錄裡。要清掉的話，可以請 Muse 忘記，或照[第 1 篇](/posts/muse/meta-muse-privacy-check/)的方式刪除資料。
 
 ---
 
