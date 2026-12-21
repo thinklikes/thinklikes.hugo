@@ -43,25 +43,26 @@ flowchart TB
 
 這篇假設你已經註冊好 Muse，但還沒連結 Gmail，直接到連接器裡接：
 
-1. 打開 Muse 的 **設定 > 連接器**
-2. 在連接器清單找到 **Gmail**，點 **連結**
-3. 畫面會跳到 Google 的登入頁，選擇要連結的 Google 帳號
-4. Google 會列出 Muse 要取得的權限，看過之後點 **繼續**（或 **允許**）
+1. 打開 Muse 的 **設定**，點 **連接器**
+2. 在 **可用** 分頁的 **精選** 裡點 **Gmail**
+3. 畫面會跳出 Gmail 連接器的說明，看過之後點 **連結**
 
-![muse-connectors-gmail.png](muse-connectors-gmail.png "設定 > 連接器裡的 Gmail")
-<!-- 截圖：Muse 設定 > 連接器 清單，標出 Gmail 和它的「連結」按鈕 -->
+![muse-connectors-gmail.png](muse-connectors-gmail.png "設定 > 連接器 > Gmail > 連結")
 
-![google-consent-muse-gmail.png](google-consent-muse-gmail.png "Google 列出 Muse 要取得的權限")
-<!-- 截圖：Google 授權頁，列出 Muse 要讀取、傳送郵件等權限的畫面（Email 與頭像請打馬賽克） -->
+說明下方有一段提醒：Muse 使用的 Gmail 資料可能會拿去改善 Meta AI，這個設定可以在 Muse 的設定裡關掉，做法見[第 1 篇](/posts/muse/meta-muse-privacy-check/)。
 
-也可以不進設定，直接在對話裡跟 Muse 說「幫我連結 Gmail」，它會附上連結按鈕，後面的流程一樣。
+4. 畫面會跳到 Google 的登入頁，選擇要連結的 Google 帳號
+5. Google 會列出 Muse 可以存取的項目，**預設都沒有勾選**。勾選 **View your email messages and settings**（讀取信件），這篇只需要這一項；要讓 Muse 幫你寫草稿、寄信，才需要再勾 **Manage drafts and send emails**
+6. 點 **Continue**
+
+![google-consent-muse-gmail.png](google-consent-muse-gmail.png "勾選要讓 Muse 存取的項目，再點 Continue")
 
 ---
 
 ## 步驟二：接上 Google 日曆
 
-1. 回到 **設定 > 連接器**，找到 **Google 日曆**（Google Calendar），點 **連結**
-2. 選和步驟一同一個 Google 帳號，看過權限後點 **繼續**
+1. 回到 **設定 > 連接器**，在 **生產力** 區找到 **Google 日曆**，點右邊的 **連結**
+2. 選和步驟一同一個 Google 帳號，在 Google 的授權頁勾選要給 Muse 的日曆權限（這篇要建活動，讀取和新增活動都要勾），再點 **Continue**
 3. 兩個都接好之後，**已連結** 分頁會看到 Gmail 和 Google 日曆
 
 ![muse-connectors-connected.png](muse-connectors-connected.png "已連結分頁裡的 Gmail 和 Google 日曆")
