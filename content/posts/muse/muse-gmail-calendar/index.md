@@ -18,7 +18,7 @@ topics = ['Muse 教學']
 
 【作者補：為什麼想讓 Muse 讀信和排行程，例如自己的信件或約會常常漏掉】
 
-讀 Gmail、看 Google 日曆這兩件事，Gemini 本來就做得到。這篇要做的是後半段：請 Muse 讀完一封邀約信之後，直接在 Google 日曆建一個活動，而且建之前會先問過你。
+這篇要請 Muse 讀完一封邀約信之後，直接在 Google 日曆建一個活動，而且建之前會先問過你。
 
 {{< mermaid >}}
 flowchart TB
@@ -34,7 +34,7 @@ flowchart TB
 ## 先準備這些
 
 1. **Muse 帳號**：還沒用過 Muse 的話，可以先看[Muse 新手上路](/posts/muse/muse-getting-started/)。也建議先看過[用 Meta Muse 之前，先看懂資安與資料蒐集](/posts/muse/meta-muse-privacy-check/)，把 AI 訓練、權限這些設定確認好。
-2. **個人的 Google 帳號**：Gmail 和 Google 日曆用同一個帳號。使用公司或學校的信箱之前，應先確認公司的資安規定，這篇用全新的個人帳號示範。
+2. **個人的 Google 帳號**：Gmail 和 Google 日曆用同一個帳號。使用公司或學校的信箱之前，應先確認資安規定，這篇用全新的個人帳號示範。
 3. **手機**：這篇全程用手機的 Muse App 操作。
 
 ---
