@@ -7,7 +7,7 @@ tags = ['Muse', 'Gmail', 'Google 日曆', '連接器']
 topics = ['Muse 教學']
 +++
 
-傳一句話給 Muse，朋友寄來的讀書會邀約就出現在 Google 日曆裡，日期和時間都填好了。
+叫 Muse 整理信件彙整行程怎麼可以這麼方便，用一句話，就可以從 Gmail 信件中建立 Google 日曆行程。
 
 ![gmail-to-calendar-result.png](gmail-to-calendar-result.png "Gmail 收到邀約信 → Muse 回報建立好了 → Google 日曆多了這個活動")
 
@@ -15,7 +15,7 @@ topics = ['Muse 教學']
 
 ## 前言
 
-【作者補：為什麼想讓 Muse 讀信和排行程，例如自己的信件或約會常常漏掉】
+不知道大家有沒有這種經驗，辦活動或是開會都會收到很多信件，這時要整理也是一件大工程，像這種固定模式的工作我們都可以透過人工智慧助理來協助我們。
 
 這篇要請 Muse 讀完一封邀約信之後，直接在 Google 日曆建一個活動，而且建之前會先問過你。
 
@@ -60,7 +60,7 @@ flowchart TB
 
 ## 步驟二：接上 Google 日曆
 
-1. 回到 **設定 > 連接器**，在 **生產力** 區找到 **Google 日曆**，點右邊的 **連結**
+1. 回到 **設定 > 連接器**，在 **精選** 裡找到 **Google 日曆**，點右邊的 **連結**
 2. 看過 Google 日曆連接器的說明後，點 **連結**
 
 ![muse-connectors-google-calendar.png](muse-connectors-google-calendar.png "設定 > 連接器 > Google 日曆 > 連結")
@@ -173,17 +173,9 @@ Meta 官方說明提到，取消連結之後 Muse 就不會再和該服務交換
 
 ---
 
-## 完成的樣子
-
-<!-- demo GIF：作者錄好後上傳 R2，換成 ![muse-gmail-calendar-demo.gif](https://pub-10500ef9b1ea48569fa85537d28ad095.r2.dev/muse-gmail-calendar-demo.gif "Muse 讀信後建立日曆活動")。建議畫面：傳步驟五的指令 → Muse 列出活動內容 → 按建立 → 切到 Google 日曆看到新活動 -->
-
----
-
 ## 小結
 
 【作者補：用下來的心得，例如哪類信件適合交給 Muse 排行程】
-
-如果你的小店或團隊也想讓 AI 幫忙整理信件和行程，歡迎從[關於我](/about/)的聯絡方式找我聊聊。
 
 ---
 
