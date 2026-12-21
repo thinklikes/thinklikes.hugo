@@ -79,7 +79,6 @@ flowchart TB
 兩個都接好之後，**已連結** 分頁會看到 Gmail 和 Google 日曆。
 
 ![muse-connectors-connected.png](muse-connectors-connected.png "已連結分頁裡的 Gmail 和 Google 日曆")
-<!-- 截圖：Muse 設定 > 連接器 > 已連結 分頁，同時看得到 Gmail 和 Google 日曆 -->
 
 ---
 
