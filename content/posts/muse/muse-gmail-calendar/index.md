@@ -140,9 +140,9 @@ Meta 官方說明提到，寄信這類重要的動作，Muse 預設會先徵求�
 
 4. Muse 回報建立完成後，打開 Google 日曆，該日期就會多一個「週六讀書會」
 
-![google-calendar-event-created.png](google-calendar-event-created.png "Google 日曆多了 Muse 建立的活動")
+![muse-event-created-result.png](muse-event-created-result.png "左邊是 Muse 回報建立完成，右邊是 Google 日曆多了這個活動")
 
-信裡沒寫清楚的資訊，例如地點，Muse 會留空，並在詢問卡片上說明，不會自己亂填。
+信裡沒寫清楚的資訊，例如地點和書名，Muse 不會自己亂填，會先問你要留空，還是補給它再建立。
 
 卡片上的 **一律允許**、**一律允許建立活動** 會讓它之後不再為同樣的動作問你。和步驟四一樣，建議先選 **允許此任務** 和 **建立**，只允許這一次。
 
