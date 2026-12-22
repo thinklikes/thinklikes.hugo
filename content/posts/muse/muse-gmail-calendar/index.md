@@ -1,7 +1,7 @@
 +++
-date = '2026-12-21'
+date = '2026-12-16T09:00:00+08:00'
 draft = false
-title = 'Muse 教學（4） - 讓 Muse 成為你的行動秘書'
+title = 'Muse 教學（3） - 讓 Muse 成為你的行動秘書'
 description = '在 Muse 接上 Gmail 和 Google 日曆，請它整理今天的信件重點和行程，再從一封邀約信直接建立日曆活動。順便把寫入權限設成每次都要你同意。'
 tags = ['Muse', 'Gmail', 'Google 日曆', '連接器']
 topics = ['Muse 教學']
@@ -16,6 +16,8 @@ topics = ['Muse 教學']
 ## 前言
 
 不知道大家有沒有這種經驗，辦活動或是開會都會收到很多信件，這時要整理也是一件大工程，像這種固定模式的工作我們都可以透過人工智慧助理來協助我們。
+
+![muse-inbox-meme.png](muse-inbox-meme.png)
 
 這篇要請 Muse 讀完一封邀約信之後，直接在 Google 日曆建一個活動，而且建之前會先問過你。
 
@@ -170,6 +172,8 @@ Meta 官方說明提到，寄信這類重要的動作，Muse 預設會先徵求�
 ![google-remove-muse.png](google-remove-muse.png "在 Google 帳戶移除 Muse 的存取權")
 
 Meta 官方說明提到，取消連結之後 Muse 就不會再和該服務交換資料，但之前讀過的內容，可能還留在 Muse 的記憶和對話紀錄裡。要清掉的話，可以請 Muse 忘記，或照[第 1 篇](/posts/muse/meta-muse-privacy-check/)的方式刪除資料。
+
+![muse-disconnect-meme.png](muse-disconnect-meme.png)
 
 ---
 
