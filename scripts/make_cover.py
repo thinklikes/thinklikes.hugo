@@ -141,6 +141,26 @@ def icon_news(d, cx, cy, c):
         d.line([(cx - 72, y), (cx + 72, y)], fill="white", width=12)
 
 
+def icon_tag(d, cx, cy, c):
+    """價格標籤加放大鏡：代表上網比價。"""
+    import math
+    a = math.radians(-35)
+    def rot(x, y):
+        return (cx - 15 + x * math.cos(a) - y * math.sin(a), cy - 10 + x * math.sin(a) + y * math.cos(a))
+    d.polygon([rot(*p) for p in [(-110, 0), (-60, -62), (95, -62), (95, 62), (-60, 62)]], fill=c)
+    hx, hy = rot(-55, 0)
+    d.ellipse([hx - 16, hy - 16, hx + 16, hy + 16], fill="white")
+    for i in range(3):
+        x0, y0 = rot(-15 + i * 32, -28)
+        x1, y1 = rot(-15 + i * 32, 28)
+        d.line([(x0, y0), (x1, y1)], fill="white", width=12)
+    # 右下角的放大鏡徽章
+    bx, by = cx + 75, cy + 75
+    d.ellipse([bx - 58, by - 58, bx + 58, by + 58], fill="white")
+    d.ellipse([bx - 36, by - 36, bx + 22, by + 22], outline=c, width=13)
+    d.line([(bx + 14, by + 14), (bx + 44, by + 44)], fill=c, width=16)
+
+
 def icon_phone(d, cx, cy, c):
     """手機加星光：代表第一次上手一個 App。"""
     d.rounded_rectangle([cx - 62, cy - 110, cx + 62, cy + 110], 24, fill=c)
@@ -174,7 +194,7 @@ def icon_memory(d, cx, cy, c):
     d.polygon([(cx + 45, cy + 40), (cx + 75, cy + 10), (cx + 100, cy + 35), (cx + 70, cy + 65)], fill=c)
 
 
-ICONS = {"memory": icon_memory, "phone": icon_phone, "news": icon_news, "lock": icon_lock, "sticker": icon_sticker, "web": icon_web, "menu": icon_menu, "chat": icon_chat, "shop": icon_shop, "book": icon_book, "relay": icon_relay, "route": icon_route, "shield": icon_shield, "calendar": icon_calendar}
+ICONS = {"memory": icon_memory, "phone": icon_phone, "news": icon_news, "lock": icon_lock, "sticker": icon_sticker, "web": icon_web, "menu": icon_menu, "chat": icon_chat, "shop": icon_shop, "book": icon_book, "relay": icon_relay, "route": icon_route, "shield": icon_shield, "calendar": icon_calendar, "tag": icon_tag}
 
 
 def main():
