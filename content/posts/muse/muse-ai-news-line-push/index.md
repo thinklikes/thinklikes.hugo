@@ -1,7 +1,7 @@
 +++
-date = '2026-12-16T15:00:00+08:00'
+date = '2026-12-16T18:00:00+08:00'
 draft = false
-title = 'Muse 教學（4） - Muse 自訂連接器串接 LINE 官方帳號'
+title = 'Muse 教學（5） - Muse 自訂連接器串接 LINE 官方帳號'
 description = '在 Muse 裡建一個 LINE 自訂連接器，再設一個每天的排程，Muse 就會整理前一天的 AI 新聞，透過你的 LINE 官方帳號推到手機。不用 Make，也不用寫程式。'
 tags = ['Muse', 'LINE 官方帳號', 'Messaging API', 'AI 新聞']
 topics = ['Muse 教學']
