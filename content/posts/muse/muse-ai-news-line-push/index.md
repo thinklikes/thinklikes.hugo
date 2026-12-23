@@ -1,7 +1,7 @@
 +++
-date = '2026-12-16T15:00:00+08:00'
+date = '2026-12-16T18:00:00+08:00'
 draft = false
-title = 'Muse 教學（4） - Muse 自訂連接器串接 LINE 官方帳號'
+title = 'Muse 教學（5） - Muse 自訂連接器串接 LINE 官方帳號'
 description = '在 Muse 裡建一個 LINE 自訂連接器，再設一個每天的排程，Muse 就會整理前一天的 AI 新聞，透過你的 LINE 官方帳號推到手機。不用 Make，也不用寫程式。'
 tags = ['Muse', 'LINE 官方帳號', 'Messaging API', 'AI 新聞']
 topics = ['Muse 教學']
@@ -10,7 +10,7 @@ aliases = ['/posts/ai-tools/muse-ai-news-line-push/']
 
 ## 前言
 
-上一篇寫完 Muse 的注意事項後，我開始用它整理每天的 AI 新聞，但內容都留在 Muse 裡，一忙就忘了打開來看。我每天一定會開的是 LINE，剛好 Muse 可以自訂連接器、之前在 AI 省時小工具的 LINE Bot 教學也建好了 LINE 官方帳號，就試著讓 Muse 把整理好的新聞直接推到 LINE。
+寫完 Muse 的注意事項後，我開始用它整理每天的 AI 新聞，但內容都留在 Muse 裡，一忙就忘了打開來看。我每天一定會開的是 LINE，剛好 Muse 可以自訂連接器、之前在 AI 省時小工具的 LINE Bot 教學也建好了 LINE 官方帳號，就試著讓 Muse 把整理好的新聞直接推到 LINE。
 
 做法是在 Muse 建一個 LINE 自訂連接器，再設每天的排程，把整理好的 AI 新聞推到你的 LINE。全程用對話完成，不用 Make，也不用自己寫程式。
 
