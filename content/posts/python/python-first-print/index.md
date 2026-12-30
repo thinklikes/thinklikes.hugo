@@ -1,5 +1,5 @@
 +++
-date = '2026-12-30T09:00:00+08:00'
+date = '2026-12-30T00:00:00+08:00'
 draft = false
 title = '用 AI 學 Python（1） - 打開 Colab，寫出第一行程式'
 description = '完全沒寫過程式也能開始：用瀏覽器打開 Google Colab，不用安裝任何東西，寫出第一行 Python，並請 Colab 裡的 Gemini 當家教，最後印出一張文字生日卡。'
