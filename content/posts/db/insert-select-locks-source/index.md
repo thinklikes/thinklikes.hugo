@@ -1,5 +1,5 @@
 +++
-date = '2026-12-30'
+date = '2026-12-30T00:00:00+08:00'
 draft = false
 title = 'DB 踩坑日記（1） - 只是讀資料的統計排程，為什麼會卡住寫入？'
 description = 'REPEATABLE READ 下，INSERT … SELECT 會對來源表掃到的列加共享鎖，持有到交易提交。看似只讀的統計排程，就這樣擋住了 API 的寫入。'
