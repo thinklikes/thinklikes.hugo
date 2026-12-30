@@ -62,10 +62,16 @@ topics = ['用 AI 學 Python']
 
 ## 一、教學
 
-【作者補：Gemini 怎麼講解 print 與執行順序，摘錄重點；有看不懂、追問的地方也記下來】
+送出開場白後，Gemini 從兩個重點開始講：
 
-![colab-gemini-lesson.png](colab-gemini-lesson.png "Gemini 講解 print")
-<!-- 截圖：Gemini 的講解內容 -->
+- **`print` 是什麼**：`print()` 就像電腦的「發言器」，把文字或數字放進括號裡，電腦就會把它印在螢幕上。文字的兩邊要加上雙引號 `"` 或單引號 `'`，電腦才知道這是你要說的「話」。
+- **程式執行的順序**：電腦看程式就像我們看書，由上往下、一行一行讀取並執行。
+
+它還直接在筆記本裡新增了一個標題和一格範例程式 `print("Hello World")`，面板下方出現「接受並執行」「接受」「取消」三個按鈕，執行後下方印出 Hello World。
+
+![colab-gemini-lesson.png](colab-gemini-lesson.png "Gemini 講解 print，並在筆記本新增範例程式")
+
+【作者補：看完講解的想法，有沒有看不懂、追問的地方；Gemini 直接幫忙新增程式這件事你怎麼看】
 
 ---
 
