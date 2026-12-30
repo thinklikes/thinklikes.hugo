@@ -174,7 +174,17 @@ def icon_memory(d, cx, cy, c):
     d.polygon([(cx + 45, cy + 40), (cx + 75, cy + 10), (cx + 100, cy + 35), (cx + 70, cy + 65)], fill=c)
 
 
-ICONS = {"memory": icon_memory, "phone": icon_phone, "news": icon_news, "lock": icon_lock, "sticker": icon_sticker, "web": icon_web, "menu": icon_menu, "chat": icon_chat, "shop": icon_shop, "book": icon_book, "relay": icon_relay, "route": icon_route, "shield": icon_shield, "calendar": icon_calendar}
+def icon_code(d, cx, cy, c):
+    """程式視窗：上方標題列三個圓點，內容是「>_」提示字元，代表寫程式。"""
+    d.rounded_rectangle([cx - 115, cy - 90, cx + 115, cy + 90], radius=20, fill=c)
+    d.rectangle([cx - 115, cy - 48, cx + 115, cy - 40], fill="white")
+    for x in (cx - 88, cx - 62, cx - 36):
+        d.ellipse([x - 9, cy - 75, x + 9, cy - 57], fill="white")
+    d.line([(cx - 75, cy - 10), (cx - 30, cy + 22), (cx - 75, cy + 54)], fill="white", width=16, joint="curve")
+    d.line([(cx - 10, cy + 56), (cx + 70, cy + 56)], fill="white", width=16)
+
+
+ICONS = {"code": icon_code, "memory": icon_memory, "phone": icon_phone, "news": icon_news, "lock": icon_lock, "sticker": icon_sticker, "web": icon_web, "menu": icon_menu, "chat": icon_chat, "shop": icon_shop, "book": icon_book, "relay": icon_relay, "route": icon_route, "shield": icon_shield, "calendar": icon_calendar}
 
 
 def main():
