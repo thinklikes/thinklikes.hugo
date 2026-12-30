@@ -174,7 +174,24 @@ def icon_memory(d, cx, cy, c):
     d.polygon([(cx + 45, cy + 40), (cx + 75, cy + 10), (cx + 100, cy + 35), (cx + 70, cy + 65)], fill=c)
 
 
-ICONS = {"memory": icon_memory, "phone": icon_phone, "news": icon_news, "lock": icon_lock, "sticker": icon_sticker, "web": icon_web, "menu": icon_menu, "chat": icon_chat, "shop": icon_shop, "book": icon_book, "relay": icon_relay, "route": icon_route, "shield": icon_shield, "calendar": icon_calendar}
+def icon_database(d, cx, cy, c):
+    """資料庫圓柱加鎖頭：代表資料庫的鎖。"""
+    d.rectangle([cx - 95, cy - 70, cx + 55, cy + 70], fill=c)
+    d.ellipse([cx - 95, cy + 40, cx + 55, cy + 100], fill=c)
+    d.ellipse([cx - 95, cy - 100, cx + 55, cy - 40], fill=c)
+    d.ellipse([cx - 80, cy - 90, cx + 40, cy - 50], fill="white")
+    for y in (cy - 10, cy + 40):
+        d.arc([cx - 95, y - 30, cx + 55, y + 30], 0, 180, fill="white", width=8)
+    d.arc([cx + 40, cy - 45, cx + 100, cy + 25], 180, 360, fill="white", width=26)
+    d.arc([cx + 40, cy - 45, cx + 100, cy + 25], 180, 360, fill=c, width=12)
+    d.line([(cx + 46, cy - 10), (cx + 46, cy + 10)], fill=c, width=12)
+    d.line([(cx + 94, cy - 10), (cx + 94, cy + 10)], fill=c, width=12)
+    d.rounded_rectangle([cx + 25, cy + 2, cx + 115, cy + 82], radius=12, fill=c, outline="white", width=8)
+    d.ellipse([cx + 61, cy + 30, cx + 79, cy + 48], fill="white")
+    d.rectangle([cx + 66, cy + 44, cx + 74, cy + 62], fill="white")
+
+
+ICONS = {"database": icon_database, "memory": icon_memory, "phone": icon_phone, "news": icon_news, "lock": icon_lock, "sticker": icon_sticker, "web": icon_web, "menu": icon_menu, "chat": icon_chat, "shop": icon_shop, "book": icon_book, "relay": icon_relay, "route": icon_route, "shield": icon_shield, "calendar": icon_calendar}
 
 
 def main():
