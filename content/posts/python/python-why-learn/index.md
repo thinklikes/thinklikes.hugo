@@ -1,8 +1,8 @@
 +++
 date = '2026-12-29T00:00:00+08:00'
 draft = false
-title = '用 AI 學 Python（0） - AI 都會寫程式了，自己學還能累積判斷力嗎？'
-description = '「用 AI 學 Python」系列的第 0 篇：AI 都會寫程式了，自己學還能累積判斷力嗎？記錄我從不會寫 Python 到做出網站放上雲端的練習歷程，請 AI 當家教，在每段學習後審視判斷力有沒有改變。'
+title = '用 AI 學 Python（0） - AI 都會寫程式了，自己還要學嗎？'
+description = '「用 AI 學 Python」系列的第 0 篇：AI 都會寫程式了，自己還要學嗎？記錄我從不會寫 Python 到做出網站放上雲端的練習歷程，請 AI 當家教，在每段學習後審視判斷力有沒有改變。'
 tags = ['Python', '入門', '學習規劃']
 topics = ['用 AI 學 Python']
 +++
