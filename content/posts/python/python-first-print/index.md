@@ -92,7 +92,6 @@ Colab 預設只會用 Python 的規則來讀儲存格裡的內容，貼其他語
 ```
 
 ![colab-gemini-tutor.png](colab-gemini-tutor.png "在 Gemini 面板貼上家教開場白")
-<!-- 截圖待更新：改用新的家教開場白 -->
 
 ---
 
